@@ -1,0 +1,357 @@
+{
+  "date": "2026-11-29",
+  "trending_daily": [
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "lang": "Python",
+      "stars_period": "1367",
+      "stars_total": "27629",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "repo": "obra/superpowers",
+      "desc": "An agentic skills framework &amp; software development methodology that works.",
+      "lang": "Shell",
+      "stars_period": "819",
+      "stars_total": "329314",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "lang": "Python",
+      "stars_period": "561",
+      "stars_total": "67710",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "lang": "Python",
+      "stars_period": "395",
+      "stars_total": "72658",
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "repo": "cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "stars_period": "215",
+      "stars_total": "20237",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "lang": "TypeScript",
+      "stars_period": "717",
+      "stars_total": "212481",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "repo": "nginx/nginx",
+      "desc": "The official NGINX Open Source repository.",
+      "lang": "C",
+      "stars_period": "135",
+      "stars_total": "33792",
+      "url": "https://github.com/nginx/nginx"
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "lang": "C++",
+      "stars_period": "113",
+      "stars_total": "13065",
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "lang": "HTML",
+      "stars_period": "495",
+      "stars_total": "75075",
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "lang": "Python",
+      "stars_period": "513",
+      "stars_total": "76995",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "lang": "TypeScript",
+      "stars_period": "293",
+      "stars_total": "13989",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "repo": "mjmirza/app-store-compliance",
+      "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "lang": "Shell",
+      "stars_period": "908",
+      "stars_total": "8786",
+      "url": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "repo": "Tracer-Cloud/opensre",
+      "desc": "The open-source agent for CI/CD reliability.",
+      "lang": "Python",
+      "stars_period": "272",
+      "stars_total": "16490",
+      "url": "https://github.com/Tracer-Cloud/opensre"
+    },
+    {
+      "repo": "toeverything/AFFiNE",
+      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "lang": "TypeScript",
+      "stars_period": "498",
+      "stars_total": "80019",
+      "url": "https://github.com/toeverything/AFFiNE"
+    },
+    {
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "desc": "The only downloader you need. 下载器的集大成者。",
+      "lang": "Python",
+      "stars_period": "654",
+      "stars_total": "20678",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "lang": "Python",
+      "stars_period": "513",
+      "stars_total": "18290",
+      "url": "https://github.com/zhouxiaoka/autoclip"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets",
+        "desc": "Cisco and OpenAI just launched Project Shirudo on November 23, 2026 to help safeguard agentic AI—here is how developers pair technical guardrails with dedicated CoreGold US-issued virtual cards so automated workflows never overrun payment budgets.",
+        "lang": "",
+        "stars_total": 60,
+        "created": "2026-11-24",
+        "topics": [
+          "agent",
+          "api",
+          "apple",
+          "applepay",
+          "coregold",
+          "openai"
+        ],
+        "url": "https://github.com/chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "alesha-pro/llm.asm",
+        "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "lang": "Assembly",
+        "stars_total": 3206,
+        "created": "2026-11-25",
+        "topics": [
+          "assembly",
+          "avx2",
+          "bare-metal",
+          "llm",
+          "machine-learning",
+          "nasm",
+          "osdev",
+          "qwen"
+        ],
+        "url": "https://github.com/alesha-pro/llm.asm"
+      },
+      {
+        "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+        "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+        "lang": "Python",
+        "stars_total": 261,
+        "created": "2026-11-24",
+        "topics": [
+          "biosignals",
+          "electrophysiology",
+          "godot",
+          "language-models",
+          "llm",
+          "llm-agents",
+          "microelectrode-arrays",
+          "neural-signals"
+        ],
+        "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning"
+      },
+      {
+        "repo": "titisseptian-SS/omniroute-explorer",
+        "desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+        "lang": "HTML",
+        "stars_total": 212,
+        "created": "2026-11-26",
+        "topics": [
+          "ai-gateway",
+          "generative-ai",
+          "llm",
+          "omniroute",
+          "openai",
+          "python",
+          "streamlit"
+        ],
+        "url": "https://github.com/titisseptian-SS/omniroute-explorer"
+      },
+      {
+        "repo": "Ndarrr07/pro-llm-api-hub",
+        "desc": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+        "lang": "HTML",
+        "stars_total": 211,
+        "created": "2026-11-26",
+        "topics": [
+          "ai-api",
+          "api-list",
+          "awesome-list",
+          "dataset",
+          "free-api",
+          "free-apis",
+          "free-llm",
+          "free-llm-api"
+        ],
+        "url": "https://github.com/Ndarrr07/pro-llm-api-hub"
+      },
+      {
+        "repo": "thebodytheory01-commits/final-round-ai-desktop",
+        "desc": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+        "lang": "HTML",
+        "stars_total": 211,
+        "created": "2026-11-26",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "ai-tools",
+          "claude-code",
+          "claude-skills",
+          "cluely",
+          "cluely-alternative"
+        ],
+        "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop"
+      },
+      {
+        "repo": "duzhenxun/pop-agent",
+        "desc": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+        "lang": "TypeScript",
+        "stars_total": 160,
+        "created": "2026-11-23",
+        "topics": [
+          "agent-ui",
+          "agentweb",
+          "agentwebui",
+          "codex",
+          "coding-agent",
+          "llm",
+          "local-first",
+          "opencode"
+        ],
+        "url": "https://github.com/duzhenxun/pop-agent"
+      },
+      {
+        "repo": "enwove/flyx",
+        "desc": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+        "lang": "C++",
+        "stars_total": 148,
+        "created": "2026-11-23",
+        "topics": [
+          "anthropic-api",
+          "cpp",
+          "cuda",
+          "gguf",
+          "inference",
+          "llm",
+          "local-llm",
+          "long-context"
+        ],
+        "url": "https://github.com/enwove/flyx"
+      },
+      {
+        "repo": "mbzuai-oryx/LoopedWSP",
+        "desc": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "lang": "Python",
+        "stars_total": 131,
+        "created": "2026-11-23",
+        "topics": [
+          "algorithmic-reasoning",
+          "claude",
+          "interpretability",
+          "llm",
+          "looped-transformer",
+          "maze-hard",
+          "mechanistic-interpretability",
+          "no-training"
+        ],
+        "url": "https://github.com/mbzuai-oryx/LoopedWSP"
+      },
+      {
+        "repo": "sqwishai/ippon",
+        "desc": "Run decision models on your Mac, down to 51 ms text (14 ms cached), 39 ms audio, 179 ms image, 828 ms video on M5 Pro. No PyTorch or cloud API.",
+        "lang": "Python",
+        "stars_total": 62,
+        "created": "2026-11-24",
+        "topics": [
+          "ai-agents",
+          "apple-silicon",
+          "classification",
+          "decision-models",
+          "gguf",
+          "inference",
+          "llm",
+          "local-ai"
+        ],
+        "url": "https://github.com/sqwishai/ippon"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "points": 961,
+        "comments": 375,
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "points": 32,
+        "comments": 21,
+        "url": "https://fleetlayer.ai/",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "Claude Code Skills Now Sharable Across Teams",
+        "points": 11,
+        "comments": 3,
+        "url": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "Show HN: Silent dictation for Claude Code via on-device lip reading",
+        "points": 18,
+        "comments": 2,
+        "url": "https://github.com/batanus/lip-dictation",
+        "date": "2026-11-26"
+      },
+      {
+        "title": "Back up your Claude Code sessions and use them on any machine",
+        "points": 31,
+        "comments": 7,
+        "url": "https://session-vault.dev/",
+        "date": "2026-11-26"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
