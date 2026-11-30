@@ -1,0 +1,466 @@
+{
+  "date": "2026-11-30",
+  "trending_daily": [
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "lang": "Python",
+      "stars_period": "1221",
+      "stars_total": "29103",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "repo": "obra/superpowers",
+      "desc": "An agentic skills framework &amp; software development methodology that works.",
+      "lang": "Shell",
+      "stars_period": "826",
+      "stars_total": "330170",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "lang": "Python",
+      "stars_period": "622",
+      "stars_total": "68442",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "lang": "Python",
+      "stars_period": "353",
+      "stars_total": "73264",
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "repo": "cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "stars_period": "175",
+      "stars_total": "20477",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "lang": "TypeScript",
+      "stars_period": "655",
+      "stars_total": "213232",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "repo": "nginx/nginx",
+      "desc": "The official NGINX Open Source repository.",
+      "lang": "C",
+      "stars_period": "94",
+      "stars_total": "33924",
+      "url": "https://github.com/nginx/nginx"
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "lang": "C++",
+      "stars_period": "101",
+      "stars_total": "13215",
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "lang": "HTML",
+      "stars_period": "530",
+      "stars_total": "75743",
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "lang": "Python",
+      "stars_period": "552",
+      "stars_total": "77755",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "lang": "TypeScript",
+      "stars_period": "332",
+      "stars_total": "14541",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "repo": "mjmirza/app-store-compliance",
+      "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "lang": "Shell",
+      "stars_period": "715",
+      "stars_total": "9361",
+      "url": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "repo": "Tracer-Cloud/opensre",
+      "desc": "The open-source agent for CI/CD reliability.",
+      "lang": "Python",
+      "stars_period": "309",
+      "stars_total": "16818",
+      "url": "https://github.com/Tracer-Cloud/opensre"
+    },
+    {
+      "repo": "toeverything/AFFiNE",
+      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "lang": "TypeScript",
+      "stars_period": "458",
+      "stars_total": "80534",
+      "url": "https://github.com/toeverything/AFFiNE"
+    },
+    {
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "desc": "The only downloader you need. 下载器的集大成者。",
+      "lang": "Python",
+      "stars_period": "614",
+      "stars_total": "21460",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "lang": "Python",
+      "stars_period": "557",
+      "stars_total": "18980",
+      "url": "https://github.com/zhouxiaoka/autoclip"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets",
+        "desc": "Cisco and OpenAI just launched Project Shirudo on November 23, 2026 to help safeguard agentic AI—here is how developers pair technical guardrails with dedicated CoreGold US-issued virtual cards so automated workflows never overrun payment budgets.",
+        "lang": "",
+        "stars_total": 70,
+        "created": "2026-11-24",
+        "topics": [
+          "agent",
+          "api",
+          "apple",
+          "applepay",
+          "coregold",
+          "openai"
+        ],
+        "url": "https://github.com/chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "alesha-pro/llm.asm",
+        "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "lang": "Python",
+        "stars_total": 3856,
+        "created": "2026-11-25",
+        "topics": [
+          "assembly",
+          "avx2",
+          "bare-metal",
+          "llm",
+          "machine-learning",
+          "nasm",
+          "osdev",
+          "qwen"
+        ],
+        "url": "https://github.com/alesha-pro/llm.asm"
+      },
+      {
+        "repo": "mays69426/oobabooga-webui",
+        "desc": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+        "lang": "Python",
+        "stars_total": 625,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "llm",
+          "ollama",
+          "oobabooga",
+          "oobabooga-2026",
+          "oobabooga-installer",
+          "oobabooga-portable",
+          "oobabooga-pro"
+        ],
+        "url": "https://github.com/mays69426/oobabooga-webui"
+      },
+      {
+        "repo": "closure5573/facefusion-fp8",
+        "desc": "FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
+        "lang": "Python",
+        "stars_total": 405,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "facefusion",
+          "facefusion-2026",
+          "facefusion-fp8",
+          "facefusion-installer",
+          "facefusion-portable",
+          "facefusion-pro",
+          "facefusion-setup"
+        ],
+        "url": "https://github.com/closure5573/facefusion-fp8"
+      },
+      {
+        "repo": "lrahimi24/applio-fp8",
+        "desc": "Applio — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.6).",
+        "lang": "Python",
+        "stars_total": 395,
+        "created": "2026-11-30",
+        "topics": [
+          "applio",
+          "applio-2026",
+          "applio-fp8",
+          "applio-installer",
+          "applio-portable",
+          "applio-pro",
+          "applio-setup",
+          "applio-windows"
+        ],
+        "url": "https://github.com/lrahimi24/applio-fp8"
+      },
+      {
+        "repo": "lacquerflaky83/swarmui-cuda",
+        "desc": "SwarmUI — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.1).",
+        "lang": "Python",
+        "stars_total": 330,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "llm",
+          "ollama",
+          "stable-diffusion",
+          "swarmui",
+          "swarmui-2026",
+          "swarmui-cuda",
+          "swarmui-installer"
+        ],
+        "url": "https://github.com/lacquerflaky83/swarmui-cuda"
+      },
+      {
+        "repo": "seleniumartifact/t2i-fp8",
+        "desc": "T2I — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.1).",
+        "lang": "Python",
+        "stars_total": 328,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "llm",
+          "ollama",
+          "stable-diffusion",
+          "t2i",
+          "t2i-2026",
+          "t2i-fp8",
+          "t2i-installer"
+        ],
+        "url": "https://github.com/seleniumartifact/t2i-fp8"
+      },
+      {
+        "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+        "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+        "lang": "Python",
+        "stars_total": 322,
+        "created": "2026-11-24",
+        "topics": [
+          "biosignals",
+          "electrophysiology",
+          "godot",
+          "language-models",
+          "llm",
+          "llm-agents",
+          "microelectrode-arrays",
+          "neural-signals"
+        ],
+        "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning"
+      },
+      {
+        "repo": "protobufrafters13/fooocus-fp8",
+        "desc": "Fooocus — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.9).",
+        "lang": "Python",
+        "stars_total": 301,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "fooocus",
+          "fooocus-2026",
+          "fooocus-fp8",
+          "fooocus-installer",
+          "fooocus-portable",
+          "fooocus-pro",
+          "fooocus-setup"
+        ],
+        "url": "https://github.com/protobufrafters13/fooocus-fp8"
+      },
+      {
+        "repo": "cirque256/hyper-sd-portable",
+        "desc": "Hyper-SD — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.2.1).",
+        "lang": "Python",
+        "stars_total": 296,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "hyper",
+          "hyper-sd",
+          "hyper-sd-2026",
+          "hyper-sd-installer",
+          "hyper-sd-portable",
+          "hyper-sd-pro",
+          "hyper-sd-setup"
+        ],
+        "url": "https://github.com/cirque256/hyper-sd-portable"
+      },
+      {
+        "repo": "kiln-port/gpt4all-portable",
+        "desc": "GPT4All — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.3).",
+        "lang": "Python",
+        "stars_total": 293,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "cuda",
+          "gpt4all",
+          "gpt4all-2026",
+          "gpt4all-installer",
+          "gpt4all-portable",
+          "gpt4all-pro",
+          "gpt4all-setup"
+        ],
+        "url": "https://github.com/kiln-port/gpt4all-portable"
+      },
+      {
+        "repo": "screedelta61/uvr5-local-ai",
+        "desc": "UVR5 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.3).",
+        "lang": "Python",
+        "stars_total": 282,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "llm",
+          "ollama",
+          "stable-diffusion",
+          "uvr5",
+          "uvr5-2026",
+          "uvr5-installer",
+          "uvr5-local-ai"
+        ],
+        "url": "https://github.com/screedelta61/uvr5-local-ai"
+      },
+      {
+        "repo": "rebecca36334/upscayl-local-ai",
+        "desc": "Upscayl — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.6).",
+        "lang": "Python",
+        "stars_total": 251,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "llm",
+          "ollama",
+          "stable-diffusion",
+          "upscayl",
+          "upscayl-2026",
+          "upscayl-installer",
+          "upscayl-local-ai"
+        ],
+        "url": "https://github.com/rebecca36334/upscayl-local-ai"
+      },
+      {
+        "repo": "finch30/cosyvoice-portable",
+        "desc": "CosyVoice — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.0.3).",
+        "lang": "Python",
+        "stars_total": 251,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "cosyvoice",
+          "cosyvoice-2026",
+          "cosyvoice-installer",
+          "cosyvoice-portable",
+          "cosyvoice-pro",
+          "cosyvoice-setup",
+          "cosyvoice-windows"
+        ],
+        "url": "https://github.com/finch30/cosyvoice-portable"
+      },
+      {
+        "repo": "gaborhood/ldsr-portable",
+        "desc": "LDSR — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.8).",
+        "lang": "Python",
+        "stars_total": 248,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "cuda",
+          "ldsr",
+          "ldsr-2026",
+          "ldsr-installer",
+          "ldsr-portable",
+          "ldsr-pro",
+          "ldsr-setup"
+        ],
+        "url": "https://github.com/gaborhood/ldsr-portable"
+      },
+      {
+        "repo": "Jeffereyn163/gpt2-webui",
+        "desc": "gpt2 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.3.8).",
+        "lang": "Python",
+        "stars_total": 242,
+        "created": "2026-11-30",
+        "topics": [
+          "comfyui",
+          "gpt2",
+          "gpt2-2026",
+          "gpt2-installer",
+          "gpt2-portable",
+          "gpt2-pro",
+          "gpt2-setup",
+          "gpt2-webui"
+        ],
+        "url": "https://github.com/Jeffereyn163/gpt2-webui"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "points": 990,
+        "comments": 392,
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "points": 35,
+        "comments": 30,
+        "url": "https://fleetlayer.ai/",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "Claude Code Skills Now Sharable Across Teams",
+        "points": 11,
+        "comments": 3,
+        "url": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "Show HN: Silent dictation for Claude Code via on-device lip reading",
+        "points": 18,
+        "comments": 2,
+        "url": "https://github.com/batanus/lip-dictation",
+        "date": "2026-11-26"
+      },
+      {
+        "title": "Back up your Claude Code sessions and use them on any machine",
+        "points": 31,
+        "comments": 7,
+        "url": "https://session-vault.dev/",
+        "date": "2026-11-26"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
