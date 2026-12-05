@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-05",
+  "trending_daily": [
+    {
+      "repo": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_period": "694",
+      "stars_total": "339819",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "repo": "bitcoin/bitcoin",
+      "desc": "Bitcoin Core integration/staging tree",
+      "lang": "C++",
+      "stars_period": "49",
+      "stars_total": "91123",
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars_period": "231",
+      "stars_total": "17474",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "desc": "",
+      "lang": "Python",
+      "stars_period": "297",
+      "stars_total": "20548",
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "lang": "",
+      "stars_period": "59",
+      "stars_total": "21362",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+    },
+    {
+      "repo": "ravindu644/Droidspaces-OSS",
+      "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "lang": "Kotlin",
+      "stars_period": "135",
+      "stars_total": "3201",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_period": "28",
+      "stars_total": "7335",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "lang": "TypeScript",
+      "stars_period": "66",
+      "stars_total": "31510",
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "repo": "cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "stars_period": "279",
+      "stars_total": "21736",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "lang": "TypeScript",
+      "stars_period": "158",
+      "stars_total": "60710",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "desc": "TradingAgents: Towards Agentic Finance Research",
+      "lang": "TypeScript",
+      "stars_period": "215",
+      "stars_total": "125313",
+      "url": "https://github.com/TauricResearch/TradingAgents"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "846652073ab-eng/agent-event-hooks",
+        "desc": "Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
+        "lang": "JavaScript",
+        "stars_total": 74,
+        "created": "2026-12-02",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai-security",
+          "claude-code",
+          "cursor",
+          "event-hooks",
+          "guardrails",
+          "hooks"
+        ],
+        "url": "https://github.com/846652073ab-eng/agent-event-hooks"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "rinbayconra1977/mit-institute-free-ai-api",
+        "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+        "lang": "",
+        "stars_total": 483,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-api",
+          "ai-models",
+          "api-gateway",
+          "artificial-intelligence",
+          "chatbot",
+          "claude",
+          "developer-tools",
+          "free-ai"
+        ],
+        "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+      },
+      {
+        "repo": "okimesem1983/blender-ai-mcp-addon",
+        "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+        "lang": "",
+        "stars_total": 478,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-agents",
+          "ai-assistant",
+          "blender",
+          "blender-addon",
+          "blender-ai",
+          "blender-automation",
+          "blender-mcp",
+          "blender-plugin"
+        ],
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+      },
+      {
+        "repo": "l0K1ngg/how-to-train-your-gpt-zh",
+        "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+        "lang": "Jupyter Notebook",
+        "stars_total": 397,
+        "created": "2026-12-01",
+        "topics": [
+          "chinese",
+          "deep-learning",
+          "from-scratch",
+          "gpt",
+          "llm",
+          "lora",
+          "pytorch",
+          "transformer"
+        ],
+        "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh"
+      },
+      {
+        "repo": "ForceCarpenterHearth/freellmapi-hub",
+        "desc": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+        "lang": "",
+        "stars_total": 212,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-gateway",
+          "api-gateway",
+          "fork",
+          "free-llm",
+          "llm",
+          "llm-proxy",
+          "openai-api",
+          "openai-compatible"
+        ],
+        "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub"
+      },
+      {
+        "repo": "scarletdonorhovel/kiri-agent-extended",
+        "desc": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+        "lang": "",
+        "stars_total": 209,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-agent",
+          "cli",
+          "coding-agent",
+          "fork",
+          "llm",
+          "rust",
+          "terminal",
+          "tui"
+        ],
+        "url": "https://github.com/scarletdonorhovel/kiri-agent-extended"
+      },
+      {
+        "repo": "zellige-ai/basinkv",
+        "desc": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+        "lang": "Python",
+        "stars_total": 198,
+        "created": "2026-12-01",
+        "topics": [
+          "apple-silicon",
+          "cuda",
+          "inference",
+          "kv-cache",
+          "llama-cpp",
+          "llm",
+          "metal",
+          "quantization"
+        ],
+        "url": "https://github.com/zellige-ai/basinkv"
+      },
+      {
+        "repo": "NandhaKishorM/sthiti",
+        "desc": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+        "lang": "Python",
+        "stars_total": 133,
+        "created": "2026-12-02",
+        "topics": [
+          "ai-safety",
+          "continual-learning",
+          "interpretability",
+          "knowledge-editing",
+          "llm",
+          "machine-learning",
+          "python-package"
+        ],
+        "url": "https://github.com/NandhaKishorM/sthiti"
+      },
+      {
+        "repo": "EL4CTEO/rust-blender-mcp",
+        "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+        "lang": "Rust",
+        "stars_total": 94,
+        "created": "2026-12-03",
+        "topics": [
+          "3d",
+          "3d-modeling",
+          "ai-agents",
+          "blender",
+          "blender-addon",
+          "claude",
+          "claude-code",
+          "gamedev"
+        ],
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+      },
+      {
+        "repo": "846652073ab-eng/agent-event-hooks",
+        "desc": "Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
+        "lang": "JavaScript",
+        "stars_total": 74,
+        "created": "2026-12-02",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai-security",
+          "claude-code",
+          "cursor",
+          "event-hooks",
+          "guardrails",
+          "hooks"
+        ],
+        "url": "https://github.com/846652073ab-eng/agent-event-hooks"
+      },
+      {
+        "repo": "DicSeek/gemlatch",
+        "desc": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
+        "lang": "Rust",
+        "stars_total": 56,
+        "created": "2026-11-30",
+        "topics": [
+          "ai",
+          "ai-coding",
+          "antigravity",
+          "claude-code",
+          "cloudflare-tunnel",
+          "coding-agent",
+          "cursor",
+          "gemini"
+        ],
+        "url": "https://github.com/DicSeek/gemlatch"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "From one Claude Code session to a team of agents",
+        "points": 62,
+        "comments": 37,
+        "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Show HN: Fewer – I cut 86% of Claude Code tokens with the same answers",
+        "points": 12,
+        "comments": 0,
+        "url": "https://github.com/hazemdawahi/fewer",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "points": 998,
+        "comments": 399,
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "points": 36,
+        "comments": 34,
+        "url": "https://fleetlayer.ai/",
+        "date": "2026-11-28"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
