@@ -151,3 +151,4 @@
 {"ts": "2026-12-03T05:33:08+08:00", "step": "collect", "ok": true, "detail": "[ok] 2026-12-03.json: trending=16 new-agent=0 new-llm=15 hn-mentions=5", "output": "/home/runner/work/signal-pipeline/signal-pipeline/data/2026-12-03.json"}
 {"ts": "2026-12-04T09:04:49+08:00", "step": "collect", "ok": true, "detail": "[ok] 2026-12-04.json: trending=16 new-agent=0 new-llm=3 hn-mentions=5", "output": "/home/runner/work/signal-pipeline/signal-pipeline/data/2026-12-04.json"}
 {"ts": "2026-12-05T15:45:31+08:00", "step": "collect", "ok": true, "detail": "[ok] 2026-12-05.json: trending=11 new-agent=1 new-llm=10 hn-mentions=4", "output": "/home/runner/work/signal-pipeline/signal-pipeline/data/2026-12-05.json"}
+{"ts": "2026-12-06T15:32:30+08:00", "step": "collect", "ok": true, "detail": "[ok] 2026-12-06.json: trending=14 new-agent=1 new-llm=12 hn-mentions=2", "output": "/home/runner/work/signal-pipeline/signal-pipeline/data/2026-12-06.json"}
