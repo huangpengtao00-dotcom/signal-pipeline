@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-07",
+  "trending_daily": [
+    {
+      "repo": "Niko1221/Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "lang": "C++",
+      "stars_period": "1170",
+      "stars_total": "54978",
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "repo": "bitcoin/bitcoin",
+      "desc": "Bitcoin Core integration/staging tree",
+      "lang": "C++",
+      "stars_period": "276",
+      "stars_total": "91887",
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "desc": "",
+      "lang": "Python",
+      "stars_period": "427",
+      "stars_total": "21653",
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "repo": "jundot/omlx",
+      "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "lang": "Python",
+      "stars_period": "306",
+      "stars_total": "24853",
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "desc": "Local inference engine optimized for NVIDIA Blackwell",
+      "lang": "C++",
+      "stars_period": "304",
+      "stars_total": "3637",
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "lang": "TypeScript",
+      "stars_period": "702",
+      "stars_total": "32756",
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "lang": "TypeScript",
+      "stars_period": "405",
+      "stars_total": "61500",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "lang": "Python",
+      "stars_period": "2723",
+      "stars_total": "7700",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "stars_period": "476",
+      "stars_total": "81819",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars_period": "1056",
+      "stars_total": "19752",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "repo": "ArnasDon/wacrm",
+      "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "lang": "TypeScript",
+      "stars_period": "357",
+      "stars_total": "3720",
+      "url": "https://github.com/ArnasDon/wacrm"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_period": "73",
+      "stars_total": "8067",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "846652073ab-eng/agent-event-hooks",
+        "desc": "Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
+        "lang": "JavaScript",
+        "stars_total": 90,
+        "created": "2026-12-02",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai-security",
+          "claude-code",
+          "cursor",
+          "event-hooks",
+          "guardrails",
+          "hooks"
+        ],
+        "url": "https://github.com/846652073ab-eng/agent-event-hooks"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "okimesem1983/blender-ai-mcp-addon",
+        "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+        "lang": "",
+        "stars_total": 1580,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-agents",
+          "ai-assistant",
+          "blender",
+          "blender-addon",
+          "blender-ai",
+          "blender-automation",
+          "blender-mcp",
+          "blender-plugin"
+        ],
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+      },
+      {
+        "repo": "HKUDS/Game-Anything",
+        "desc": "Game-Anything: Play Games. Learn Anything",
+        "lang": "JavaScript",
+        "stars_total": 1253,
+        "created": "2026-12-06",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-games",
+          "edtech",
+          "game-based-learning",
+          "game-development",
+          "game-generation",
+          "llm"
+        ],
+        "url": "https://github.com/HKUDS/Game-Anything"
+      },
+      {
+        "repo": "l0K1ngg/how-to-train-your-gpt-zh",
+        "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+        "lang": "Jupyter Notebook",
+        "stars_total": 512,
+        "created": "2026-12-01",
+        "topics": [
+          "chinese",
+          "deep-learning",
+          "from-scratch",
+          "gpt",
+          "llm",
+          "lora",
+          "pytorch",
+          "transformer"
+        ],
+        "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh"
+      },
+      {
+        "repo": "EL4CTEO/rust-blender-mcp",
+        "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+        "lang": "Rust",
+        "stars_total": 337,
+        "created": "2026-12-03",
+        "topics": [
+          "3d",
+          "3d-modeling",
+          "ai-agents",
+          "blender",
+          "blender-addon",
+          "claude",
+          "claude-code",
+          "gamedev"
+        ],
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+      },
+      {
+        "repo": "ForceCarpenterHearth/freellmapi-hub",
+        "desc": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+        "lang": "",
+        "stars_total": 212,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-gateway",
+          "api-gateway",
+          "fork",
+          "free-llm",
+          "llm",
+          "llm-proxy",
+          "openai-api",
+          "openai-compatible"
+        ],
+        "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub"
+      },
+      {
+        "repo": "zellige-ai/basinkv",
+        "desc": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+        "lang": "Python",
+        "stars_total": 211,
+        "created": "2026-12-01",
+        "topics": [
+          "apple-silicon",
+          "cuda",
+          "inference",
+          "kv-cache",
+          "llama-cpp",
+          "llm",
+          "metal",
+          "quantization"
+        ],
+        "url": "https://github.com/zellige-ai/basinkv"
+      },
+      {
+        "repo": "scarletdonorhovel/kiri-agent-extended",
+        "desc": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+        "lang": "",
+        "stars_total": 208,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-agent",
+          "cli",
+          "coding-agent",
+          "fork",
+          "llm",
+          "rust",
+          "terminal",
+          "tui"
+        ],
+        "url": "https://github.com/scarletdonorhovel/kiri-agent-extended"
+      },
+      {
+        "repo": "NandhaKishorM/sthiti",
+        "desc": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+        "lang": "Python",
+        "stars_total": 160,
+        "created": "2026-12-02",
+        "topics": [
+          "ai-safety",
+          "continual-learning",
+          "interpretability",
+          "knowledge-editing",
+          "llm",
+          "machine-learning",
+          "python-package"
+        ],
+        "url": "https://github.com/NandhaKishorM/sthiti"
+      },
+      {
+        "repo": "d3xvn/pawn",
+        "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+        "lang": "Python",
+        "stars_total": 157,
+        "created": "2026-12-06",
+        "topics": [
+          "ai",
+          "chess",
+          "chess-engine",
+          "llm",
+          "transformers"
+        ],
+        "url": "https://github.com/d3xvn/pawn"
+      },
+      {
+        "repo": "aporiafox/AI-Xue",
+        "desc": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+        "lang": "Typst",
+        "stars_total": 120,
+        "created": "2026-12-04",
+        "topics": [
+          "ai",
+          "chinese",
+          "education",
+          "high-school",
+          "llm",
+          "textbook",
+          "typst"
+        ],
+        "url": "https://github.com/aporiafox/AI-Xue"
+      },
+      {
+        "repo": "Eas00000n/persona-loop",
+        "desc": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
+        "lang": "Python",
+        "stars_total": 115,
+        "created": "2026-12-06",
+        "topics": [
+          "agent-skills",
+          "ai-character",
+          "chatbot",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "evals",
+          "llm"
+        ],
+        "url": "https://github.com/Eas00000n/persona-loop"
+      },
+      {
+        "repo": "jwuthri-cloud/QuireAi",
+        "desc": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
+        "lang": "Python",
+        "stars_total": 92,
+        "created": "2026-12-03",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "claude",
+          "data-science",
+          "ipynb",
+          "jupyter",
+          "jupyter-kernel",
+          "llm"
+        ],
+        "url": "https://github.com/jwuthri-cloud/QuireAi"
+      },
+      {
+        "repo": "846652073ab-eng/agent-event-hooks",
+        "desc": "Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
+        "lang": "JavaScript",
+        "stars_total": 90,
+        "created": "2026-12-02",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai-security",
+          "claude-code",
+          "cursor",
+          "event-hooks",
+          "guardrails",
+          "hooks"
+        ],
+        "url": "https://github.com/846652073ab-eng/agent-event-hooks"
+      },
+      {
+        "repo": "NVlabs/nanolize",
+        "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
+        "lang": "Python",
+        "stars_total": 84,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "coding-agents",
+          "llm",
+          "mcp",
+          "token-efficiency"
+        ],
+        "url": "https://github.com/NVlabs/nanolize"
+      },
+      {
+        "repo": "bts-io/codehawk",
+        "desc": "Pull request reviews, scans and browser checks for GitHub, run in your own Actions with your own model key.",
+        "lang": "TypeScript",
+        "stars_total": 61,
+        "created": "2026-12-01",
+        "topics": [
+          "ai-code-review",
+          "anthropic",
+          "browser-testing",
+          "cloudflare-workers",
+          "code-review",
+          "devsecops",
+          "gemini",
+          "github-actions"
+        ],
+        "url": "https://github.com/bts-io/codehawk"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "From one Claude Code session to a team of agents",
+        "points": 62,
+        "comments": 37,
+        "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Show HN: Fewer – I cut 86% of Claude Code tokens with the same answers",
+        "points": 12,
+        "comments": 0,
+        "url": "https://github.com/hazemdawahi/fewer",
+        "date": "2026-11-30"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
