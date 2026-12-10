@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-10",
+  "trending_daily": [
+    {
+      "repo": "langbot-app/LangBot",
+      "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "stars_period": "845",
+      "stars_total": "21280",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "lang": "Rust",
+      "stars_period": "1750",
+      "stars_total": "15861",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars_period": "438",
+      "stars_total": "35702",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "lang": "Python",
+      "stars_period": "4",
+      "stars_total": "1262",
+      "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_period": "376",
+      "stars_total": "269956",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "lang": "Python",
+      "stars_period": "2236",
+      "stars_total": "69208",
+      "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "lang": "CSS",
+      "stars_period": "1193",
+      "stars_total": "10631",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "lang": "Rust",
+      "stars_period": "918",
+      "stars_total": "4160",
+      "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "lang": "TypeScript",
+      "stars_period": "104",
+      "stars_total": "92060",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "lang": "TypeScript",
+      "stars_period": "200",
+      "stars_total": "2837",
+      "url": "https://github.com/MiniMax-AI/minimax-code"
+    },
+    {
+      "repo": "elastic/elasticsearch",
+      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+      "lang": "Java",
+      "stars_period": "233",
+      "stars_total": "79354",
+      "url": "https://github.com/elastic/elasticsearch"
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "lang": "TypeScript",
+      "stars_period": "1094",
+      "stars_total": "6929",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "KaelLee335/agent-evaluation-platform",
+        "desc": "A black-box evaluation platform for tool-calling agents: benchmark cases, deterministic evaluators, replayable traces, regression gates and optional LLM-judge second opinions.",
+        "lang": "Python",
+        "stars_total": 68,
+        "created": "2026-12-05",
+        "topics": [
+          "agent",
+          "agent-evaluation",
+          "ai-agent",
+          "benchmark",
+          "evaluation",
+          "llm-evaluation",
+          "pydantic",
+          "python"
+        ],
+        "url": "https://github.com/KaelLee335/agent-evaluation-platform"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "HKUDS/Game-Anything",
+        "desc": "Game-Anything: Play Games. Learn Anything",
+        "lang": "JavaScript",
+        "stars_total": 5623,
+        "created": "2026-12-06",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-games",
+          "edtech",
+          "game-based-learning",
+          "game-development",
+          "game-generation",
+          "llm"
+        ],
+        "url": "https://github.com/HKUDS/Game-Anything"
+      },
+      {
+        "repo": "liebridunin1973/meshmuse",
+        "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "lang": "",
+        "stars_total": 1424,
+        "created": "2026-12-07",
+        "topics": [
+          "3d-modeling",
+          "ai-3d",
+          "ai-assistant",
+          "automation",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools"
+        ],
+        "url": "https://github.com/liebridunin1973/meshmuse"
+      },
+      {
+        "repo": "NVlabs/nanolize",
+        "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+        "lang": "Python",
+        "stars_total": 805,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "coding-agents",
+          "llm",
+          "mcp",
+          "token-efficiency"
+        ],
+        "url": "https://github.com/NVlabs/nanolize"
+      },
+      {
+        "repo": "aporiafox/AI-Xue",
+        "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+        "lang": "Typst",
+        "stars_total": 803,
+        "created": "2026-12-04",
+        "topics": [
+          "ai",
+          "chinese",
+          "education",
+          "high-school",
+          "llm",
+          "textbook",
+          "typst"
+        ],
+        "url": "https://github.com/aporiafox/AI-Xue"
+      },
+      {
+        "repo": "erkamyaman/sleepytoken",
+        "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+        "lang": "Rust",
+        "stars_total": 662,
+        "created": "2026-12-08",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "automation",
+          "claude-code",
+          "cli",
+          "codex",
+          "coding-agents",
+          "gemini-cli"
+        ],
+        "url": "https://github.com/erkamyaman/sleepytoken"
+      },
+      {
+        "repo": "d3xvn/pawn",
+        "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+        "lang": "Python",
+        "stars_total": 355,
+        "created": "2026-12-06",
+        "topics": [
+          "ai",
+          "chess",
+          "chess-engine",
+          "llm",
+          "transformers"
+        ],
+        "url": "https://github.com/d3xvn/pawn"
+      },
+      {
+        "repo": "ForceCarpenterHearth/freellmapi-hub",
+        "desc": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+        "lang": "",
+        "stars_total": 210,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-gateway",
+          "api-gateway",
+          "fork",
+          "free-llm",
+          "llm",
+          "llm-proxy",
+          "openai-api",
+          "openai-compatible"
+        ],
+        "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub"
+      },
+      {
+        "repo": "scarletdonorhovel/kiri-agent-extended",
+        "desc": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+        "lang": "",
+        "stars_total": 200,
+        "created": "2026-12-04",
+        "topics": [
+          "ai-agent",
+          "cli",
+          "coding-agent",
+          "fork",
+          "llm",
+          "rust",
+          "terminal",
+          "tui"
+        ],
+        "url": "https://github.com/scarletdonorhovel/kiri-agent-extended"
+      },
+      {
+        "repo": "keirioriawy1989/freelane",
+        "desc": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command.",
+        "lang": "",
+        "stars_total": 177,
+        "created": "2026-12-06",
+        "topics": [
+          "ai-api",
+          "ai-coding-agent",
+          "ai-gateway",
+          "chat-completions",
+          "coding-assistant",
+          "dev",
+          "developer-tools",
+          "free-ai-api"
+        ],
+        "url": "https://github.com/keirioriawy1989/freelane"
+      },
+      {
+        "repo": "Eas00000n/persona-loop",
+        "desc": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
+        "lang": "Python",
+        "stars_total": 170,
+        "created": "2026-12-06",
+        "topics": [
+          "agent-skills",
+          "ai-character",
+          "chatbot",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "evals",
+          "llm"
+        ],
+        "url": "https://github.com/Eas00000n/persona-loop"
+      },
+      {
+        "repo": "ThinkOffApp/tensorfold-iphone",
+        "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+        "lang": "Swift",
+        "stars_total": 136,
+        "created": "2026-12-08",
+        "topics": [
+          "apple-silicon",
+          "ios",
+          "iphone",
+          "llm",
+          "local-llm",
+          "metal",
+          "mixture-of-experts",
+          "offline-ai"
+        ],
+        "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+      },
+      {
+        "repo": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+        "desc": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
+        "lang": "",
+        "stars_total": 117,
+        "created": "2026-12-09",
+        "topics": [
+          "ai",
+          "chatgpt",
+          "custom-gpt",
+          "data-extraction",
+          "docker",
+          "documentation",
+          "express",
+          "generative-ai"
+        ],
+        "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge"
+      },
+      {
+        "repo": "MayorBurst81/TanStack-AI-Toolkit",
+        "desc": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+        "lang": "",
+        "stars_total": 116,
+        "created": "2026-12-09",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-sdk",
+          "anthropic",
+          "chatbot",
+          "function-calling",
+          "gemini",
+          "generative-ai"
+        ],
+        "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit"
+      },
+      {
+        "repo": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+        "desc": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
+        "lang": "",
+        "stars_total": 116,
+        "created": "2026-12-09",
+        "topics": [
+          "ai-agents",
+          "ai-sdk",
+          "angular",
+          "anthropic",
+          "artificial-intelligence",
+          "chatbot",
+          "gemini",
+          "generative-ai"
+        ],
+        "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit"
+      },
+      {
+        "repo": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+        "desc": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.",
+        "lang": "",
+        "stars_total": 116,
+        "created": "2026-12-09",
+        "topics": [
+          "ai-agents",
+          "ai-sdk",
+          "angular",
+          "anthropic",
+          "artificial-intelligence",
+          "chatbot",
+          "gemini",
+          "generative-ai"
+        ],
+        "url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+        "points": 53,
+        "comments": 34,
+        "url": "https://github.com/riseandignite/minimail",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "points": 56,
+        "comments": 38,
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "date": "2026-12-07"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
