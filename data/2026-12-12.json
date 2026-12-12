@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-12",
+  "trending_daily": [
+    {
+      "repo": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars_period": "1273",
+      "stars_total": "37509",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "lang": "Rust",
+      "stars_period": "648",
+      "stars_total": "5762",
+      "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "stars_period": "926",
+      "stars_total": "23624",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "lang": "Go",
+      "stars_period": "1501",
+      "stars_total": "38686",
+      "url": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "desc": "",
+      "lang": "Lua",
+      "stars_period": "108",
+      "stars_total": "2152",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "lang": "JavaScript",
+      "stars_period": "1418",
+      "stars_total": "85932",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "lang": "TypeScript",
+      "stars_period": "608",
+      "stars_total": "93281",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "repo": "CopilotKit/OpenBot",
+      "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "lang": "TypeScript",
+      "stars_period": "223",
+      "stars_total": "15365",
+      "url": "https://github.com/CopilotKit/OpenBot"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_period": "336",
+      "stars_total": "270908",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "lang": "JavaScript",
+      "stars_period": "1110",
+      "stars_total": "210105",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "repo": "weave-os/router",
+      "desc": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+      "lang": "Go",
+      "stars_period": "293",
+      "stars_total": "6175",
+      "url": "https://github.com/weave-os/router"
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "lang": "TypeScript",
+      "stars_period": "1638",
+      "stars_total": "9299",
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-workday-founder-enterprise-software-agent-workflow-billing-guide",
+        "desc": "Workday 联合创始人 Aneel Bhusri 在 Fortune Brainstorm AI 现场指出，本轮 AI 正在直接参与认知与决策，重塑企业软件工作流——深度解析现代化软件团队与出海企业在引入新一代 AI SaaS 时，怎么用 CoreGold 虚拟卡 实现敏捷采购与成本闭环。",
+        "lang": "",
+        "stars_total": 65,
+        "created": "2026-12-08",
+        "topics": [
+          "agent",
+          "ai",
+          "coregold",
+          "saas",
+          "usdt",
+          "workflo",
+          "workflow"
+        ],
+        "url": "https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-workday-founder-enterprise-software-agent-workflow-billing-guide"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "HKUDS/Game-Anything",
+        "desc": "Game-Anything: Play Games. Learn Anything",
+        "lang": "JavaScript",
+        "stars_total": 6411,
+        "created": "2026-12-06",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-games",
+          "edtech",
+          "game-based-learning",
+          "game-development",
+          "game-generation",
+          "llm"
+        ],
+        "url": "https://github.com/HKUDS/Game-Anything"
+      },
+      {
+        "repo": "51bodila/all-uncensored-ai",
+        "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "lang": "Python",
+        "stars_total": 5523,
+        "created": "2026-12-10",
+        "topics": [
+          "abliterated",
+          "cli",
+          "gguf",
+          "llm",
+          "local-ai",
+          "local-llm",
+          "offline-ai",
+          "ollama"
+        ],
+        "url": "https://github.com/51bodila/all-uncensored-ai"
+      },
+      {
+        "repo": "liebridunin1973/meshmuse",
+        "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "lang": "",
+        "stars_total": 1435,
+        "created": "2026-12-07",
+        "topics": [
+          "3d-modeling",
+          "ai-3d",
+          "ai-assistant",
+          "automation",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools"
+        ],
+        "url": "https://github.com/liebridunin1973/meshmuse"
+      },
+      {
+        "repo": "erkamyaman/sleepytoken",
+        "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+        "lang": "Rust",
+        "stars_total": 1019,
+        "created": "2026-12-08",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "automation",
+          "claude-code",
+          "cli",
+          "codex",
+          "coding-agents",
+          "gemini-cli"
+        ],
+        "url": "https://github.com/erkamyaman/sleepytoken"
+      },
+      {
+        "repo": "51bodila/awesome-chatgpt-trading",
+        "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+        "lang": "Python",
+        "stars_total": 652,
+        "created": "2026-12-11",
+        "topics": [
+          "ai-trading",
+          "algorithmic-trading",
+          "alpaca",
+          "backtesting",
+          "chatgpt",
+          "codex",
+          "learn-trading",
+          "llm"
+        ],
+        "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+      },
+      {
+        "repo": "d3xvn/pawn",
+        "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+        "lang": "Python",
+        "stars_total": 366,
+        "created": "2026-12-06",
+        "topics": [
+          "ai",
+          "chess",
+          "chess-engine",
+          "llm",
+          "transformers"
+        ],
+        "url": "https://github.com/d3xvn/pawn"
+      },
+      {
+        "repo": "ThinkOffApp/tensorfold-iphone",
+        "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+        "lang": "Swift",
+        "stars_total": 319,
+        "created": "2026-12-08",
+        "topics": [
+          "apple-silicon",
+          "ios",
+          "iphone",
+          "llm",
+          "local-llm",
+          "metal",
+          "mixture-of-experts",
+          "offline-ai"
+        ],
+        "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+      },
+      {
+        "repo": "gogoymh/ontology-anything",
+        "desc": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+        "lang": "Rust",
+        "stars_total": 255,
+        "created": "2026-12-06",
+        "topics": [
+          "ai-agents",
+          "entity-extraction",
+          "grpc",
+          "information-extraction",
+          "json-ld",
+          "knowledge-graph",
+          "llm",
+          "mcp"
+        ],
+        "url": "https://github.com/gogoymh/ontology-anything"
+      },
+      {
+        "repo": "MANMAY01-bug/local-llm-chat-ui",
+        "desc": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+        "lang": "",
+        "stars_total": 223,
+        "created": "2026-12-11",
+        "topics": [
+          "ai",
+          "artificial-intelligence",
+          "chatbot",
+          "desktop-ai",
+          "edge-ai",
+          "ggml",
+          "gguf-models",
+          "ggufs"
+        ],
+        "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui"
+      },
+      {
+        "repo": "Eas00000n/persona-loop",
+        "desc": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
+        "lang": "Python",
+        "stars_total": 176,
+        "created": "2026-12-06",
+        "topics": [
+          "agent-skills",
+          "ai-character",
+          "chatbot",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "evals",
+          "llm"
+        ],
+        "url": "https://github.com/Eas00000n/persona-loop"
+      },
+      {
+        "repo": "51bodila/jailbreak-ai",
+        "desc": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+        "lang": "Python",
+        "stars_total": 137,
+        "created": "2026-12-10",
+        "topics": [
+          "abliteration",
+          "gguf",
+          "heretic",
+          "llm",
+          "mlx",
+          "ollama"
+        ],
+        "url": "https://github.com/51bodila/jailbreak-ai"
+      },
+      {
+        "repo": "mirabase/mirabase",
+        "desc": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+        "lang": "TypeScript",
+        "stars_total": 123,
+        "created": "2026-12-07",
+        "topics": [
+          "agent-memory",
+          "agentic-ai",
+          "ai-agents",
+          "ai-memory",
+          "claude-code",
+          "context-engineering",
+          "filesystem",
+          "knowledge-base"
+        ],
+        "url": "https://github.com/mirabase/mirabase"
+      },
+      {
+        "repo": "ThinkOffApp/tensorfold-android",
+        "desc": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+        "lang": "Java",
+        "stars_total": 119,
+        "created": "2026-12-08",
+        "topics": [
+          "adreno",
+          "android",
+          "llm",
+          "local-llm",
+          "mixture-of-experts",
+          "offline-ai",
+          "on-device-ai",
+          "qwen"
+        ],
+        "url": "https://github.com/ThinkOffApp/tensorfold-android"
+      },
+      {
+        "repo": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+        "desc": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
+        "lang": "",
+        "stars_total": 117,
+        "created": "2026-12-09",
+        "topics": [
+          "ai",
+          "chatgpt",
+          "custom-gpt",
+          "data-extraction",
+          "docker",
+          "documentation",
+          "express",
+          "generative-ai"
+        ],
+        "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge"
+      },
+      {
+        "repo": "PentagonHunterSpike/GPT-Crawler-Knowledge",
+        "desc": "GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.",
+        "lang": "",
+        "stars_total": 116,
+        "created": "2026-12-09",
+        "topics": [
+          "ai",
+          "chatgpt",
+          "custom-gpt",
+          "data-extraction",
+          "docker",
+          "documentation",
+          "express",
+          "generative-ai"
+        ],
+        "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "points": 20,
+        "comments": 3,
+        "url": "https://rdui.app",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+        "points": 25,
+        "comments": 21,
+        "url": "https://news.ycombinator.com/item?id=50859956",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+        "points": 12,
+        "comments": 6,
+        "url": "https://github.com/A79-ai/ampup-memory",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+        "points": 58,
+        "comments": 36,
+        "url": "https://github.com/riseandignite/minimail",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "points": 57,
+        "comments": 39,
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "date": "2026-12-07"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
