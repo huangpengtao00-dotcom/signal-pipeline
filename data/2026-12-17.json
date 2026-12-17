@@ -1,0 +1,502 @@
+{
+  "date": "2026-12-17",
+  "trending_daily": [
+    {
+      "repo": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars_period": "620",
+      "stars_total": "10387",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "desc": "A fast, native Microsoft Teams chat client.",
+      "lang": "Rust",
+      "stars_period": "825",
+      "stars_total": "2722",
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "lang": "TypeScript",
+      "stars_period": "2118",
+      "stars_total": "108947",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "stars_period": "753",
+      "stars_total": "71590",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_period": "1313",
+      "stars_total": "349914",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_period": "2614",
+      "stars_total": "18230",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "lang": "C#",
+      "stars_period": "523",
+      "stars_total": "1961",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "lang": "Rust",
+      "stars_period": "1040",
+      "stars_total": "14941",
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "repo": "jamwithai/production-agentic-rag-course",
+      "desc": "",
+      "lang": "Python",
+      "stars_period": "173",
+      "stars_total": "11019",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course"
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "lang": "Python",
+      "stars_period": "6",
+      "stars_total": "3409",
+      "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "stars_period": "48",
+      "stars_total": "40574",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "repo": "gofiber/fiber",
+      "desc": "⚡️ Express inspired web framework written in Go",
+      "lang": "Go",
+      "stars_period": "33",
+      "stars_total": "40762",
+      "url": "https://github.com/gofiber/fiber"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "shell-media478/steinberg-groove-agent-6",
+        "desc": "Steinberg Groove Agent 6 is a drum workstation and beat production plugin for Windows. Supports acoustic and electronic kits, pattern sequencing and multi-output mixing.",
+        "lang": "Rust",
+        "stars_total": 173,
+        "created": "2026-12-14",
+        "topics": [
+          "agent",
+          "agent-6",
+          "agent-based",
+          "agent-memory",
+          "agent-ops",
+          "audio-plugin",
+          "daw",
+          "groove-agent"
+        ],
+        "url": "https://github.com/shell-media478/steinberg-groove-agent-6"
+      },
+      {
+        "repo": "Billyhub86/datadog-agent",
+        "desc": "Datadog Agent is monitoring software that collects metrics, logs, and traces from your hosts and sends them to the Datadog platform.",
+        "lang": "Rust",
+        "stars_total": 173,
+        "created": "2026-12-13",
+        "topics": [
+          "agent",
+          "agent-ide",
+          "apm-agent",
+          "beginner-datadog-agent",
+          "cli",
+          "data-transformation",
+          "datadog",
+          "datadog-agent"
+        ],
+        "url": "https://github.com/Billyhub86/datadog-agent"
+      },
+      {
+        "repo": "momozi1996/awesome-gpt-6.3-astra-games",
+        "desc": "GPT-6.3 Astra 游戏合集 🎮 154+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏，50+ 原始的提示词prompt",
+        "lang": "",
+        "stars_total": 162,
+        "created": "2026-12-13",
+        "topics": [
+          "agent",
+          "agents",
+          "ai-games",
+          "awesome",
+          "browser-games",
+          "game-collection",
+          "games",
+          "gpt"
+        ],
+        "url": "https://github.com/momozi1996/awesome-gpt-6.3-astra-games"
+      },
+      {
+        "repo": "victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide",
+        "desc": "谷歌把专门帮企业干活的 Gemini Agent for Business 推向了全球市场，自动串联查资料、写邮件和跑业务流——用大白话拆解外贸团队、工作室和超级个体在开通 Google Workspace 与智能体套餐时，怎么用 CoreGold 虚拟卡 分账控费、防超支。",
+        "lang": "",
+        "stars_total": 69,
+        "created": "2026-12-11",
+        "topics": [
+          "agent",
+          "agent-skills",
+          "agentic-ai",
+          "coregold",
+          "gemini",
+          "gemini-ai",
+          "gemini-api",
+          "saas"
+        ],
+        "url": "https://github.com/victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide"
+      },
+      {
+        "repo": "abbayankale-blip/coregold-usdt-vcc-reonic-series-b-climate-tech-ai-agents-field-ops-billing-guide",
+        "desc": "Climate-tech startup Reonic raised a Series B round to scale AI agents that automate solar and energy installer workflows—see how vertical SaaS builders and field-service operators isolate cloud, mapping, and software budgets with CoreGold.",
+        "lang": "",
+        "stars_total": 53,
+        "created": "2026-12-11",
+        "topics": [
+          "agent",
+          "agent-skills",
+          "coregold",
+          "saas",
+          "usdt",
+          "usdt-checkout",
+          "vcc"
+        ],
+        "url": "https://github.com/abbayankale-blip/coregold-usdt-vcc-reonic-series-b-climate-tech-ai-agents-field-ops-billing-guide"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "walidboulanouar/freefall",
+        "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "lang": "Python",
+        "stars_total": 20518,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "desktop-agent",
+          "gemini",
+          "linux",
+          "llm",
+          "macos"
+        ],
+        "url": "https://github.com/walidboulanouar/freefall"
+      },
+      {
+        "repo": "51bodila/awesome-chatgpt-trading",
+        "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+        "lang": "Python",
+        "stars_total": 1154,
+        "created": "2026-12-11",
+        "topics": [
+          "ai-trading",
+          "algorithmic-trading",
+          "alpaca",
+          "backtesting",
+          "chatgpt",
+          "codex",
+          "learn-trading",
+          "llm"
+        ],
+        "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+      },
+      {
+        "repo": "priyankavergadia/fde-cookbook",
+        "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+        "lang": "Python",
+        "stars_total": 322,
+        "created": "2026-12-11",
+        "topics": [
+          "agents",
+          "ai-agents",
+          "ai-engineer",
+          "ai-engineering",
+          "career",
+          "claude",
+          "cookbook",
+          "evals"
+        ],
+        "url": "https://github.com/priyankavergadia/fde-cookbook"
+      },
+      {
+        "repo": "MANMAY01-bug/local-llm-chat-ui",
+        "desc": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+        "lang": "CMake",
+        "stars_total": 225,
+        "created": "2026-12-11",
+        "topics": [
+          "ai",
+          "artificial-intelligence",
+          "chatbot",
+          "desktop-ai",
+          "edge-ai",
+          "ggml",
+          "gguf-models",
+          "ggufs"
+        ],
+        "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui"
+      },
+      {
+        "repo": "Carm1ne6/jailbreak-every-ai",
+        "desc": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+        "lang": "PowerShell",
+        "stars_total": 138,
+        "created": "2026-12-11",
+        "topics": [
+          "ai-agents",
+          "ai-jailbreak",
+          "antigravity",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "cli",
+          "codex"
+        ],
+        "url": "https://github.com/Carm1ne6/jailbreak-every-ai"
+      },
+      {
+        "repo": "TianyuCodings/NanoSkydive",
+        "desc": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "lang": "Python",
+        "stars_total": 123,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agents",
+          "computer-use",
+          "llm",
+          "macos",
+          "mujoco",
+          "robotics",
+          "vision-language-model"
+        ],
+        "url": "https://github.com/TianyuCodings/NanoSkydive"
+      },
+      {
+        "repo": "Joker-x-dev/DeftHand",
+        "desc": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+        "lang": "Kotlin",
+        "stars_total": 96,
+        "created": "2026-12-12",
+        "topics": [
+          "ai-agent",
+          "android",
+          "automation",
+          "jetpack-compose",
+          "kotlin",
+          "llm",
+          "local-llm",
+          "macro"
+        ],
+        "url": "https://github.com/Joker-x-dev/DeftHand"
+      },
+      {
+        "repo": "kendrekaran/glide",
+        "desc": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+        "lang": "Swift",
+        "stars_total": 71,
+        "created": "2026-12-15",
+        "topics": [
+          "accessibility",
+          "ai-agent",
+          "computer-use",
+          "llm",
+          "macos",
+          "swift"
+        ],
+        "url": "https://github.com/kendrekaran/glide"
+      },
+      {
+        "repo": "SaschaHeyer/model-bunker",
+        "desc": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
+        "lang": "Shell",
+        "stars_total": 70,
+        "created": "2026-12-11",
+        "topics": [
+          "agent-skills",
+          "gemma4",
+          "llama-cpp",
+          "llm",
+          "local-ai",
+          "ollama",
+          "open-weights",
+          "qwen4"
+        ],
+        "url": "https://github.com/SaschaHeyer/model-bunker"
+      },
+      {
+        "repo": "deepfates/inky",
+        "desc": "Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for Thinking Machines' Inkling-2-Mini-Base.",
+        "lang": "TypeScript",
+        "stars_total": 63,
+        "created": "2026-12-12",
+        "topics": [
+          "apple-silicon",
+          "base-model",
+          "llm",
+          "loom",
+          "mlx",
+          "writing-tool"
+        ],
+        "url": "https://github.com/deepfates/inky"
+      },
+      {
+        "repo": "zach0028/oxil",
+        "desc": "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.",
+        "lang": "Rust",
+        "stars_total": 63,
+        "created": "2026-12-12",
+        "topics": [
+          "apple-silicon",
+          "inference-engine",
+          "llm",
+          "local-llm",
+          "metal",
+          "mlx",
+          "rust",
+          "vlm"
+        ],
+        "url": "https://github.com/zach0028/oxil"
+      },
+      {
+        "repo": "STARMEXXX/noleash",
+        "desc": "The strongest uncensored AI your computer can run. One-command install, works offline, lives in your Telegram and writes posts in your voice.",
+        "lang": "Python",
+        "stars_total": 62,
+        "created": "2026-12-11",
+        "topics": [
+          "ai",
+          "llm",
+          "local-llm",
+          "offline",
+          "ollama",
+          "python",
+          "telegram-bot",
+          "uncensored"
+        ],
+        "url": "https://github.com/STARMEXXX/noleash"
+      },
+      {
+        "repo": "off-grid-ai/qwen4-phone",
+        "desc": "Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-35B on it for you, and you can use it from anywhere. About 12 tokens a second on code on a 2020 phone, with no subscription and no cloud.",
+        "lang": "C",
+        "stars_total": 58,
+        "created": "2026-12-13",
+        "topics": [
+          "android",
+          "coding-agent",
+          "edge-ai",
+          "llm",
+          "local-llm",
+          "mixture-of-experts",
+          "offline-ai",
+          "on-device-ai"
+        ],
+        "url": "https://github.com/off-grid-ai/qwen4-phone"
+      },
+      {
+        "repo": "nostrface/nostrface",
+        "desc": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
+        "lang": "TypeScript",
+        "stars_total": 52,
+        "created": "2026-12-12",
+        "topics": [
+          "ai",
+          "bep-52",
+          "bittorrent",
+          "censorship-resistant",
+          "datasets",
+          "decentralized",
+          "llm",
+          "machine-learning"
+        ],
+        "url": "https://github.com/nostrface/nostrface"
+      },
+      {
+        "repo": "UniteDolphinDart/ai-youtube-shorts-generator",
+        "desc": "AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content creators and social media marketers use it to repurpose podcasts, highlight key moments, and scale vertic",
+        "lang": "Rust",
+        "stars_total": 52,
+        "created": "2026-12-15",
+        "topics": [
+          "2short-ai-alternative",
+          "ai-clip-generator",
+          "ai-clipping",
+          "auto-clip",
+          "auto-crop",
+          "highlight-detection",
+          "klap-alternative",
+          "llm"
+        ],
+        "url": "https://github.com/UniteDolphinDart/ai-youtube-shorts-generator"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+        "points": 83,
+        "comments": 45,
+        "url": "https://news.ycombinator.com/item?id=50891739",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+        "points": 56,
+        "comments": 2,
+        "url": "https://github.com/gnawbit/tabretake",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+        "points": 34,
+        "comments": 3,
+        "url": "https://github.com/skillland-io/skill-validator",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "points": 25,
+        "comments": 4,
+        "url": "https://rdui.app",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+        "points": 110,
+        "comments": 142,
+        "url": "https://news.ycombinator.com/item?id=50859956",
+        "date": "2026-12-11"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
