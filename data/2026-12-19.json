@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-19",
+  "trending_daily": [
+    {
+      "repo": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_period": "1243",
+      "stars_total": "352217",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "stars_period": "677",
+      "stars_total": "4224",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "repo": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars_period": "1136",
+      "stars_total": "12076",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "repo": "php/php-src",
+      "desc": "The PHP Interpreter",
+      "lang": "C",
+      "stars_period": "24",
+      "stars_total": "42003",
+      "url": "https://github.com/php/php-src"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "stars_period": "718",
+      "stars_total": "6649",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "repo": "commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "lang": "Python",
+      "stars_period": "719",
+      "stars_total": "65891",
+      "url": "https://github.com/commaai/openpilot"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "stars_period": "1184",
+      "stars_total": "73714",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "repo": "obra/superpowers",
+      "desc": "An agentic skills framework &amp; software development methodology that works.",
+      "lang": "Shell",
+      "stars_period": "712",
+      "stars_total": "340520",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "repo": "unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data &amp; AI",
+      "lang": "Java",
+      "stars_period": "68",
+      "stars_total": "4086",
+      "url": "https://github.com/unitycatalog/unitycatalog"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "stars_period": "24",
+      "stars_total": "10656",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "stars_period": "323",
+      "stars_total": "41143",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "lang": "Python",
+      "stars_period": "22",
+      "stars_total": "3527",
+      "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+      "repo": "NVIDIA/physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "lang": "Python",
+      "stars_period": "38",
+      "stars_total": "3868",
+      "url": "https://github.com/NVIDIA/physicsnemo"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "kaminskilawrence42/world-machine-2024-pro",
+        "desc": "World Machine 2024 Pro is a terrain generation and erosion simulation tool for Windows. Supports node-based terrain building, multi-scale erosion simulation and procedural texture export.",
+        "lang": "Rust",
+        "stars_total": 290,
+        "created": "2026-12-15",
+        "topics": [
+          "2024-pro",
+          "agent",
+          "classification",
+          "computer-vision",
+          "hello-world",
+          "machine-2024",
+          "machine-learning-algorithms",
+          "pandas"
+        ],
+        "url": "https://github.com/kaminskilawrence42/world-machine-2024-pro"
+      },
+      {
+        "repo": "momozi1996/awesome-gpt-6.3-astra-games",
+        "desc": "GPT-6.3 Astra 游戏合集 🎮 154+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏，50+ 原始的提示词prompt",
+        "lang": "",
+        "stars_total": 214,
+        "created": "2026-12-13",
+        "topics": [
+          "agent",
+          "agents",
+          "ai-games",
+          "awesome",
+          "browser-games",
+          "game-collection",
+          "games",
+          "gpt"
+        ],
+        "url": "https://github.com/momozi1996/awesome-gpt-6.3-astra-games"
+      },
+      {
+        "repo": "shell-media478/steinberg-groove-agent-6",
+        "desc": "Steinberg Groove Agent 6 is a drum workstation and beat production plugin for Windows. Supports acoustic and electronic kits, pattern sequencing and multi-output mixing.",
+        "lang": "Rust",
+        "stars_total": 189,
+        "created": "2026-12-14",
+        "topics": [
+          "agent",
+          "agent-6",
+          "agent-based",
+          "agent-memory",
+          "agent-ops",
+          "audio-plugin",
+          "daw",
+          "groove-agent"
+        ],
+        "url": "https://github.com/shell-media478/steinberg-groove-agent-6"
+      },
+      {
+        "repo": "Billyhub86/datadog-agent",
+        "desc": "Datadog Agent is monitoring software that collects metrics, logs, and traces from your hosts and sends them to the Datadog platform.",
+        "lang": "Rust",
+        "stars_total": 188,
+        "created": "2026-12-13",
+        "topics": [
+          "agent",
+          "agent-ide",
+          "apm-agent",
+          "beginner-datadog-agent",
+          "cli",
+          "data-transformation",
+          "datadog",
+          "datadog-agent"
+        ],
+        "url": "https://github.com/Billyhub86/datadog-agent"
+      },
+      {
+        "repo": "kenveroworks/benson",
+        "desc": "The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private)",
+        "lang": "Swift",
+        "stars_total": 138,
+        "created": "2026-12-16",
+        "topics": [
+          "agent",
+          "apple-silicon",
+          "byok",
+          "computer-use",
+          "macos",
+          "skydive",
+          "skydive-alternative",
+          "swift"
+        ],
+        "url": "https://github.com/kenveroworks/benson"
+      },
+      {
+        "repo": "czg1225/PEAR-Go",
+        "desc": "PEAR-Go: Learning to Use Robots Efficiently",
+        "lang": "Python",
+        "stars_total": 53,
+        "created": "2026-12-16",
+        "topics": [
+          "agent",
+          "efficiency",
+          "embody",
+          "libero",
+          "llm",
+          "post-training",
+          "reinforcement-learning",
+          "robot-use-agent"
+        ],
+        "url": "https://github.com/czg1225/PEAR-Go"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "walidboulanouar/freefall",
+        "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "lang": "Python",
+        "stars_total": 31239,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "desktop-agent",
+          "gemini",
+          "linux",
+          "llm",
+          "macos"
+        ],
+        "url": "https://github.com/walidboulanouar/freefall"
+      },
+      {
+        "repo": "kendrekaran/glide",
+        "desc": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+        "lang": "Swift",
+        "stars_total": 157,
+        "created": "2026-12-15",
+        "topics": [
+          "accessibility",
+          "ai-agent",
+          "computer-use",
+          "llm",
+          "macos",
+          "swift"
+        ],
+        "url": "https://github.com/kendrekaran/glide"
+      },
+      {
+        "repo": "TianyuCodings/NanoSkydive",
+        "desc": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "lang": "Python",
+        "stars_total": 149,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agents",
+          "computer-use",
+          "llm",
+          "macos",
+          "mujoco",
+          "robotics",
+          "vision-language-model"
+        ],
+        "url": "https://github.com/TianyuCodings/NanoSkydive"
+      },
+      {
+        "repo": "yyexee/stocks-agent",
+        "desc": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+        "lang": "Python",
+        "stars_total": 103,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agents",
+          "dow-jones",
+          "finance",
+          "hang-seng-index",
+          "investing",
+          "llm",
+          "nasdaq",
+          "sp500"
+        ],
+        "url": "https://github.com/yyexee/stocks-agent"
+      },
+      {
+        "repo": "Abhishek764/opensky",
+        "desc": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+        "lang": "Python",
+        "stars_total": 93,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agent",
+          "computer-use",
+          "desktop-automation",
+          "llm",
+          "open-source",
+          "pyside6",
+          "python",
+          "skydive-alternative"
+        ],
+        "url": "https://github.com/Abhishek764/opensky"
+      },
+      {
+        "repo": "willsshan/kaze",
+        "desc": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
+        "lang": "TypeScript",
+        "stars_total": 84,
+        "created": "2026-12-16",
+        "topics": [
+          "ai-agent",
+          "desktop-app",
+          "electron",
+          "llm",
+          "local-first",
+          "markdown",
+          "mcp",
+          "memory"
+        ],
+        "url": "https://github.com/willsshan/kaze"
+      },
+      {
+        "repo": "NHTanvir/awesome-ai-dev-tools",
+        "desc": "awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data",
+        "lang": "Python",
+        "stars_total": 83,
+        "created": "2026-12-14",
+        "topics": [
+          "ai-coding",
+          "ai-engineering",
+          "ai-tools",
+          "awesome",
+          "awesome-list",
+          "coding-agents",
+          "developer-tools",
+          "llm"
+        ],
+        "url": "https://github.com/NHTanvir/awesome-ai-dev-tools"
+      },
+      {
+        "repo": "AutonomOps/OpenDevv",
+        "desc": "The open-source Personal AI Software Engineer.",
+        "lang": "TypeScript",
+        "stars_total": 81,
+        "created": "2026-12-15",
+        "topics": [
+          "agent-harness",
+          "agentic-ai",
+          "ai",
+          "ai-agents",
+          "ai-code-review",
+          "ai-coding-agent",
+          "ai-software-engineer",
+          "code-graph"
+        ],
+        "url": "https://github.com/AutonomOps/OpenDevv"
+      },
+      {
+        "repo": "off-grid-ai/qwen4-phone",
+        "desc": "Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-35B on it for you, and you can use it from anywhere. About 12 tokens a second on code on a 2020 phone, with no subscription and no cloud.",
+        "lang": "C",
+        "stars_total": 70,
+        "created": "2026-12-13",
+        "topics": [
+          "android",
+          "coding-agent",
+          "edge-ai",
+          "llm",
+          "local-llm",
+          "mixture-of-experts",
+          "offline-ai",
+          "on-device-ai"
+        ],
+        "url": "https://github.com/off-grid-ai/qwen4-phone"
+      },
+      {
+        "repo": "morel-ai-lab/morel-flash",
+        "desc": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+        "lang": "Python",
+        "stars_total": 59,
+        "created": "2026-12-15",
+        "topics": [
+          "linear-attention",
+          "llm",
+          "rocm"
+        ],
+        "url": "https://github.com/morel-ai-lab/morel-flash"
+      },
+      {
+        "repo": "yanstd888/awesome-free-ai",
+        "desc": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
+        "lang": "JavaScript",
+        "stars_total": 57,
+        "created": "2026-12-16",
+        "topics": [
+          "ai-coding",
+          "ai-tools",
+          "awesome",
+          "awesome-list",
+          "chatgpt-alternative",
+          "deepseek",
+          "free-ai",
+          "free-ai-tools"
+        ],
+        "url": "https://github.com/yanstd888/awesome-free-ai"
+      },
+      {
+        "repo": "czg1225/PEAR-Go",
+        "desc": "PEAR-Go: Learning to Use Robots Efficiently",
+        "lang": "Python",
+        "stars_total": 53,
+        "created": "2026-12-16",
+        "topics": [
+          "agent",
+          "efficiency",
+          "embody",
+          "libero",
+          "llm",
+          "post-training",
+          "reinforcement-learning",
+          "robot-use-agent"
+        ],
+        "url": "https://github.com/czg1225/PEAR-Go"
+      },
+      {
+        "repo": "UniteDolphinDart/ai-youtube-shorts-generator",
+        "desc": "AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content creators and social media marketers use it to repurpose podcasts, highlight key moments, and scale vertic",
+        "lang": "Rust",
+        "stars_total": 52,
+        "created": "2026-12-15",
+        "topics": [
+          "2short-ai-alternative",
+          "ai-clip-generator",
+          "ai-clipping",
+          "auto-clip",
+          "auto-crop",
+          "highlight-detection",
+          "klap-alternative",
+          "llm"
+        ],
+        "url": "https://github.com/UniteDolphinDart/ai-youtube-shorts-generator"
+      },
+      {
+        "repo": "longevitywxz/OmniAgent",
+        "desc": "Evidence verification for AI agents. Check claims, citations, and final reports against original data. Local-first, deterministic, and model-independent.",
+        "lang": "Python",
+        "stars_total": 51,
+        "created": "2026-12-13",
+        "topics": [
+          "agent-tools",
+          "ai-agents",
+          "citation-verification",
+          "data-validation",
+          "evidence-verification",
+          "github-actions",
+          "guardrails",
+          "langchain"
+        ],
+        "url": "https://github.com/longevitywxz/OmniAgent"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+        "points": 31,
+        "comments": 3,
+        "url": "https://www.impulselabs.ai/",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+        "points": 83,
+        "comments": 49,
+        "url": "https://news.ycombinator.com/item?id=50891739",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+        "points": 56,
+        "comments": 3,
+        "url": "https://github.com/gnawbit/tabretake",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+        "points": 34,
+        "comments": 4,
+        "url": "https://github.com/skillland-io/skill-validator",
+        "date": "2026-12-14"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
