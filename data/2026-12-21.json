@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-21",
+  "trending_daily": [
+    {
+      "repo": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
+      "stars_period": "1240",
+      "stars_total": "4685",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "repo": "HiveForensics-AI/knolo-core",
+      "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "lang": "JavaScript",
+      "stars_period": "327",
+      "stars_total": "935",
+      "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "stars_period": "1369",
+      "stars_total": "7332",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "lang": "TypeScript",
+      "stars_period": "57",
+      "stars_total": "23479",
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "lang": "Rust",
+      "stars_period": "180",
+      "stars_total": "23172",
+      "url": "https://github.com/1jehuang/jcode"
+    },
+    {
+      "repo": "antirez/ds4",
+      "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "lang": "C",
+      "stars_period": "202",
+      "stars_total": "25114",
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "lang": "Python",
+      "stars_period": "613",
+      "stars_total": "52958",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "repo": "google-research/harness2",
+      "desc": "",
+      "lang": "Python",
+      "stars_period": "352",
+      "stars_total": "31153",
+      "url": "https://github.com/google-research/harness2"
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "lang": "Python",
+      "stars_period": "188",
+      "stars_total": "13085",
+      "url": "https://github.com/SnailSploit/Claude-Red"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "stars_period": "533",
+      "stars_total": "11955",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "repo": "immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "lang": "TypeScript",
+      "stars_period": "682",
+      "stars_total": "123132",
+      "url": "https://github.com/immich-app/immich"
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "desc": "The #1 Open Source Pentest Harness",
+      "lang": "TypeScript",
+      "stars_period": "511",
+      "stars_total": "3179",
+      "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "lang": "Python",
+      "stars_period": "659",
+      "stars_total": "131845",
+      "url": "https://github.com/debpalash/VoiceStudio"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "kaminskilawrence42/world-machine-2024-pro",
+        "desc": "World Machine 2024 Pro is a terrain generation and erosion simulation tool for Windows. Supports node-based terrain building, multi-scale erosion simulation and procedural texture export.",
+        "lang": "Rust",
+        "stars_total": 391,
+        "created": "2026-12-15",
+        "topics": [
+          "2024-pro",
+          "agent",
+          "classification",
+          "computer-vision",
+          "hello-world",
+          "machine-2024",
+          "machine-learning-algorithms",
+          "pandas"
+        ],
+        "url": "https://github.com/kaminskilawrence42/world-machine-2024-pro"
+      },
+      {
+        "repo": "kenveroworks/benson",
+        "desc": "The fastest open-source Skydive alternative for macOS and Windows (native Swift and .NET, 100% local voice, BYOK, no telemetry)",
+        "lang": "Swift",
+        "stars_total": 165,
+        "created": "2026-12-16",
+        "topics": [
+          "agent",
+          "apple-silicon",
+          "byok",
+          "computer-use",
+          "csharp",
+          "dotnet",
+          "macos",
+          "skydive"
+        ],
+        "url": "https://github.com/kenveroworks/benson"
+      },
+      {
+        "repo": "czg1225/PEAR-Go",
+        "desc": "PEAR-Go: Learning to Use Robots Efficiently",
+        "lang": "Python",
+        "stars_total": 71,
+        "created": "2026-12-16",
+        "topics": [
+          "agent",
+          "efficiency",
+          "embody",
+          "libero",
+          "llm",
+          "post-training",
+          "reinforcement-learning",
+          "robot-use-agent"
+        ],
+        "url": "https://github.com/czg1225/PEAR-Go"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "walidboulanouar/freefall",
+        "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "lang": "Python",
+        "stars_total": 36714,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "desktop-agent",
+          "gemini",
+          "linux",
+          "llm",
+          "macos"
+        ],
+        "url": "https://github.com/walidboulanouar/freefall"
+      },
+      {
+        "repo": "Sudhendra/pretrain-index",
+        "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "lang": "TypeScript",
+        "stars_total": 1165,
+        "created": "2026-12-19",
+        "topics": [
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "mcp-server"
+        ],
+        "url": "https://github.com/Sudhendra/pretrain-index"
+      },
+      {
+        "repo": "yyexee/stocks-agent",
+        "desc": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+        "lang": "Python",
+        "stars_total": 200,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agents",
+          "dow-jones",
+          "finance",
+          "hang-seng-index",
+          "investing",
+          "llm",
+          "nasdaq",
+          "sp500"
+        ],
+        "url": "https://github.com/yyexee/stocks-agent"
+      },
+      {
+        "repo": "kendrekaran/glide",
+        "desc": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+        "lang": "Swift",
+        "stars_total": 172,
+        "created": "2026-12-15",
+        "topics": [
+          "accessibility",
+          "ai-agent",
+          "computer-use",
+          "llm",
+          "macos",
+          "swift"
+        ],
+        "url": "https://github.com/kendrekaran/glide"
+      },
+      {
+        "repo": "TianyuCodings/NanoSkydive",
+        "desc": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "lang": "Python",
+        "stars_total": 171,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agents",
+          "computer-use",
+          "llm",
+          "macos",
+          "mujoco",
+          "robotics",
+          "vision-language-model"
+        ],
+        "url": "https://github.com/TianyuCodings/NanoSkydive"
+      },
+      {
+        "repo": "Abhishek764/opensky",
+        "desc": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+        "lang": "Python",
+        "stars_total": 119,
+        "created": "2026-12-15",
+        "topics": [
+          "ai-agent",
+          "computer-use",
+          "desktop-automation",
+          "llm",
+          "open-source",
+          "pyside6",
+          "python",
+          "skydive-alternative"
+        ],
+        "url": "https://github.com/Abhishek764/opensky"
+      },
+      {
+        "repo": "morel-ai-lab/morel-flash",
+        "desc": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+        "lang": "Python",
+        "stars_total": 117,
+        "created": "2026-12-15",
+        "topics": [
+          "linear-attention",
+          "llm",
+          "rocm"
+        ],
+        "url": "https://github.com/morel-ai-lab/morel-flash"
+      },
+      {
+        "repo": "51bodila/multi-model-cheat-codes",
+        "desc": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo",
+        "lang": "Shell",
+        "stars_total": 111,
+        "created": "2026-12-18",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "antigravity",
+          "claude",
+          "claude-code",
+          "codex",
+          "gemini",
+          "llm"
+        ],
+        "url": "https://github.com/51bodila/multi-model-cheat-codes"
+      },
+      {
+        "repo": "zhu-j-faceonlive/Chotu-TTS",
+        "desc": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+        "lang": "JavaScript",
+        "stars_total": 105,
+        "created": "2026-12-20",
+        "topics": [
+          "browser-tts",
+          "edge-ai",
+          "javascript",
+          "llm",
+          "offline",
+          "on-device-ai",
+          "onnx",
+          "onnxruntime"
+        ],
+        "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+      },
+      {
+        "repo": "willsshan/kaze",
+        "desc": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
+        "lang": "TypeScript",
+        "stars_total": 86,
+        "created": "2026-12-16",
+        "topics": [
+          "ai-agent",
+          "desktop-app",
+          "electron",
+          "llm",
+          "local-first",
+          "markdown",
+          "mcp",
+          "memory"
+        ],
+        "url": "https://github.com/willsshan/kaze"
+      },
+      {
+        "repo": "AutonomOps/OpenDevv",
+        "desc": "The open-source Personal AI Software Engineer.",
+        "lang": "TypeScript",
+        "stars_total": 83,
+        "created": "2026-12-15",
+        "topics": [
+          "agent-harness",
+          "agentic-ai",
+          "ai",
+          "ai-agents",
+          "ai-code-review",
+          "ai-coding-agent",
+          "ai-software-engineer",
+          "code-graph"
+        ],
+        "url": "https://github.com/AutonomOps/OpenDevv"
+      },
+      {
+        "repo": "actual-computer/actual-cpp",
+        "desc": "Actual's fork of llama.cpp: the engine in the Actual client",
+        "lang": "C++",
+        "stars_total": 71,
+        "created": "2026-12-18",
+        "topics": [
+          "cuda",
+          "gguf",
+          "inference",
+          "llama-cpp",
+          "llm",
+          "metal"
+        ],
+        "url": "https://github.com/actual-computer/actual-cpp"
+      },
+      {
+        "repo": "czg1225/PEAR-Go",
+        "desc": "PEAR-Go: Learning to Use Robots Efficiently",
+        "lang": "Python",
+        "stars_total": 71,
+        "created": "2026-12-16",
+        "topics": [
+          "agent",
+          "efficiency",
+          "embody",
+          "libero",
+          "llm",
+          "post-training",
+          "reinforcement-learning",
+          "robot-use-agent"
+        ],
+        "url": "https://github.com/czg1225/PEAR-Go"
+      },
+      {
+        "repo": "Naton1/printer",
+        "desc": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto,",
+        "lang": "Python",
+        "stars_total": 68,
+        "created": "2026-12-19",
+        "topics": [
+          "ai-agents",
+          "algorithmic-trading",
+          "alpaca",
+          "autonomous-agents",
+          "claude",
+          "kalshi",
+          "llm",
+          "llm-agents"
+        ],
+        "url": "https://github.com/Naton1/printer"
+      },
+      {
+        "repo": "yanstd888/awesome-free-ai",
+        "desc": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
+        "lang": "JavaScript",
+        "stars_total": 67,
+        "created": "2026-12-16",
+        "topics": [
+          "ai-coding",
+          "ai-tools",
+          "awesome",
+          "awesome-list",
+          "chatgpt-alternative",
+          "deepseek",
+          "free-ai",
+          "free-ai-tools"
+        ],
+        "url": "https://github.com/yanstd888/awesome-free-ai"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+        "points": 26,
+        "comments": 1,
+        "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "Show HN: Vespin – a Slack style workspace for coding agents",
+        "points": 12,
+        "comments": 16,
+        "url": "https://vespin.dev/",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "Claude Code is killing the Clean Code star",
+        "points": 11,
+        "comments": 2,
+        "url": "https://news.ycombinator.com/item?id=50957745",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+        "points": 32,
+        "comments": 3,
+        "url": "https://www.impulselabs.ai/",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+        "points": 83,
+        "comments": 51,
+        "url": "https://news.ycombinator.com/item?id=50891739",
+        "date": "2026-12-14"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
