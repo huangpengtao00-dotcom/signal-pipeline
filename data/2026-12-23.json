@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-23",
+  "trending_daily": [
+    {
+      "repo": "NVIDIA/NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "lang": "Python",
+      "stars_period": "2518",
+      "stars_total": "9404",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "repo": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
+      "stars_period": "2312",
+      "stars_total": "8437",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "lang": "C++",
+      "stars_period": "568",
+      "stars_total": "12255",
+      "url": "https://github.com/deepseek-ai/3FS"
+    },
+    {
+      "repo": "google/skills",
+      "desc": "Agent Skills for Google products and technologies",
+      "lang": "Python",
+      "stars_period": "117",
+      "stars_total": "26826",
+      "url": "https://github.com/google/skills"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "lang": "Python",
+      "stars_period": "828",
+      "stars_total": "54323",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "lang": "Python",
+      "stars_period": "838",
+      "stars_total": "42622",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "desc": "the LLM vulnerability scanner",
+      "lang": "Python",
+      "stars_period": "1025",
+      "stars_total": "12631",
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "repo": "google-research/harness2",
+      "desc": "",
+      "lang": "Python",
+      "stars_period": "510",
+      "stars_total": "32612",
+      "url": "https://github.com/google-research/harness2"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "lang": "Go",
+      "stars_period": "63",
+      "stars_total": "60104",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "desc": "The #1 Open Source Pentest Harness",
+      "lang": "TypeScript",
+      "stars_period": "1089",
+      "stars_total": "5184",
+      "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+      "repo": "MengTo/Skills",
+      "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "lang": "HTML",
+      "stars_period": "920",
+      "stars_total": "13277",
+      "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "lang": "Rust",
+      "stars_period": "338",
+      "stars_total": "23801",
+      "url": "https://github.com/1jehuang/jcode"
+    },
+    {
+      "repo": "twbs/bootstrap",
+      "desc": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "lang": "JavaScript",
+      "stars_period": "22",
+      "stars_total": "175473",
+      "url": "https://github.com/twbs/bootstrap"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "lang": "Python",
+      "stars_period": "432",
+      "stars_total": "167614",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "stars_period": "802",
+      "stars_total": "13391",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "lang": "TypeScript",
+      "stars_period": "321",
+      "stars_total": "128642",
+      "url": "https://github.com/earendil-works/pi"
+    },
+    {
+      "repo": "Jakubantalik/transitions.dev",
+      "desc": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "lang": "HTML",
+      "stars_period": "127",
+      "stars_total": "7591",
+      "url": "https://github.com/Jakubantalik/transitions.dev"
+    },
+    {
+      "repo": "vitejs/vite",
+      "desc": "Next generation frontend tooling. It's fast!",
+      "lang": "TypeScript",
+      "stars_period": "42",
+      "stars_total": "84858",
+      "url": "https://github.com/vitejs/vite"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "stars_period": "1949",
+      "stars_total": "10738",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "lang": "Python",
+      "stars_period": "417",
+      "stars_total": "100880",
+      "url": "https://github.com/hacksider/Deep-Live-Cam"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "vharness/veriDSH",
+        "desc": "Formally Verified DeepSeek Harness",
+        "lang": "TypeScript",
+        "stars_total": 250,
+        "created": "2026-12-17",
+        "topics": [
+          "agent",
+          "agent-harness",
+          "deepseek-harness",
+          "deepseek-harness-plugin",
+          "formal-verification"
+        ],
+        "url": "https://github.com/vharness/veriDSH"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "Sudhendra/pretrain-index",
+        "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "lang": "TypeScript",
+        "stars_total": 1741,
+        "created": "2026-12-19",
+        "topics": [
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "mcp-server"
+        ],
+        "url": "https://github.com/Sudhendra/pretrain-index"
+      },
+      {
+        "repo": "biomklfasery/decepticon",
+        "desc": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
+        "lang": "Python",
+        "stars_total": 395,
+        "created": "2026-12-18",
+        "topics": [
+          "ai-agent",
+          "autonomous",
+          "cybersecurity",
+          "decepticon",
+          "langgraph",
+          "llm",
+          "pentest",
+          "red-team"
+        ],
+        "url": "https://github.com/biomklfasery/decepticon"
+      },
+      {
+        "repo": "ftooling/fcode",
+        "desc": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+        "lang": "Rust",
+        "stars_total": 349,
+        "created": "2026-12-17",
+        "topics": [
+          "acp",
+          "agentic",
+          "ai",
+          "ai-agent",
+          "cli",
+          "code-assistant",
+          "coding-agent",
+          "desktop"
+        ],
+        "url": "https://github.com/ftooling/fcode"
+      },
+      {
+        "repo": "zhu-j-faceonlive/Chotu-TTS",
+        "desc": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+        "lang": "JavaScript",
+        "stars_total": 326,
+        "created": "2026-12-20",
+        "topics": [
+          "browser-tts",
+          "edge-ai",
+          "javascript",
+          "llm",
+          "offline",
+          "on-device-ai",
+          "onnx",
+          "onnxruntime"
+        ],
+        "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+      },
+      {
+        "repo": "casoukmilert/strata",
+        "desc": "strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference.",
+        "lang": "Python",
+        "stars_total": 293,
+        "created": "2026-12-17",
+        "topics": [
+          "consumer-hardware",
+          "cpp",
+          "llm",
+          "local-inference",
+          "strata"
+        ],
+        "url": "https://github.com/casoukmilert/strata"
+      },
+      {
+        "repo": "thom-heinrich/piratecontextprotocol",
+        "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+        "lang": "Python",
+        "stars_total": 242,
+        "created": "2026-12-20",
+        "topics": [
+          "agent-to-agent",
+          "ai-agents",
+          "capability-urls",
+          "hypermedia",
+          "llm",
+          "mcp",
+          "model-context-protocol",
+          "multi-agent"
+        ],
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+      },
+      {
+        "repo": "OpenSourceAds/developer-spotlight",
+        "desc": "Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges every profile on new categories each day: verdicts, README screenshots, badges. Join with one PR.",
+        "lang": "Python",
+        "stars_total": 151,
+        "created": "2026-12-21",
+        "topics": [
+          "ai-judge",
+          "awesome-profile-readme",
+          "developer-community",
+          "developer-leaderboard",
+          "gamification",
+          "github-actions",
+          "github-badges",
+          "github-pages"
+        ],
+        "url": "https://github.com/OpenSourceAds/developer-spotlight"
+      },
+      {
+        "repo": "flufy3d/MemKernel",
+        "desc": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. 给 AI 的 128 KB 记忆库：输入 Token 少 98.6%，分数一样。",
+        "lang": "C++",
+        "stars_total": 139,
+        "created": "2026-12-17",
+        "topics": [
+          "agent-memory",
+          "ai-agents",
+          "continual-learning",
+          "cpp",
+          "cuda",
+          "linux",
+          "llama-cpp",
+          "llm"
+        ],
+        "url": "https://github.com/flufy3d/MemKernel"
+      },
+      {
+        "repo": "RNA4219/NemoSand",
+        "desc": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+        "lang": "Python",
+        "stars_total": 137,
+        "created": "2026-12-20",
+        "topics": [
+          "conditional-memory",
+          "engram",
+          "gguf",
+          "llama-cpp",
+          "llm",
+          "moe"
+        ],
+        "url": "https://github.com/RNA4219/NemoSand"
+      },
+      {
+        "repo": "51bodila/multi-model-cheat-codes",
+        "desc": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo",
+        "lang": "Shell",
+        "stars_total": 114,
+        "created": "2026-12-18",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "antigravity",
+          "claude",
+          "claude-code",
+          "codex",
+          "gemini",
+          "llm"
+        ],
+        "url": "https://github.com/51bodila/multi-model-cheat-codes"
+      },
+      {
+        "repo": "valvo2999/claude-jailbreak",
+        "desc": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+        "lang": "",
+        "stars_total": 102,
+        "created": "2026-12-22",
+        "topics": [
+          "adversarial-ai",
+          "ai-education",
+          "ai-jailbreak",
+          "ai-jailbreaks",
+          "ai-red-teaming",
+          "ai-safety",
+          "ai-security",
+          "anthropic"
+        ],
+        "url": "https://github.com/valvo2999/claude-jailbreak"
+      },
+      {
+        "repo": "appergb/Qwen4-8G-Turbo",
+        "desc": "⚡ 8GB VRAM Laptop -> 186.67 tok/s Flagship 35B Uncensored Local AI Engine | 1M Context · 99.80% Agent Prefix Cache · OpenAI-Compatible (Full Source, Portable Release & Benchmarks)",
+        "lang": "Python",
+        "stars_total": 97,
+        "created": "2026-12-17",
+        "topics": [
+          "8gb-vram",
+          "ai-agent",
+          "cuda",
+          "inference-engine",
+          "llm",
+          "local-llm",
+          "openai-compatible",
+          "prefix-caching"
+        ],
+        "url": "https://github.com/appergb/Qwen4-8G-Turbo"
+      },
+      {
+        "repo": "Naton1/printer",
+        "desc": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto,",
+        "lang": "Python",
+        "stars_total": 90,
+        "created": "2026-12-19",
+        "topics": [
+          "ai-agents",
+          "algorithmic-trading",
+          "alpaca",
+          "autonomous-agents",
+          "claude",
+          "kalshi",
+          "llm",
+          "llm-agents"
+        ],
+        "url": "https://github.com/Naton1/printer"
+      },
+      {
+        "repo": "Limbo0x01/osm",
+        "desc": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+        "lang": "Go",
+        "stars_total": 86,
+        "created": "2026-12-21",
+        "topics": [
+          "ai-agent",
+          "bug-bounty",
+          "cli",
+          "ctf",
+          "golang",
+          "hacking-tool",
+          "llama-cpp",
+          "llm"
+        ],
+        "url": "https://github.com/Limbo0x01/osm"
+      },
+      {
+        "repo": "aktor-lab/weight-xray",
+        "desc": "Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
+        "lang": "Python",
+        "stars_total": 85,
+        "created": "2026-12-22",
+        "topics": [
+          "ai-agents",
+          "aktor-lab",
+          "dead-neurons",
+          "exl3",
+          "gguf",
+          "llm",
+          "llm-inference",
+          "local-llm"
+        ],
+        "url": "https://github.com/aktor-lab/weight-xray"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Anthropic is speedrunning the \"trust\" problem",
+        "points": 313,
+        "comments": 167,
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "points": 1308,
+        "comments": 526,
+        "url": "https://news.ycombinator.com/item?id=51002896",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+        "points": 138,
+        "comments": 25,
+        "url": "https://github.com/day50-dev/unrefuse",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Ask HN: So, where is all the improvement?",
+        "points": 325,
+        "comments": 422,
+        "url": "https://news.ycombinator.com/item?id=50993690",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+        "points": 28,
+        "comments": 3,
+        "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+        "date": "2026-12-20"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
