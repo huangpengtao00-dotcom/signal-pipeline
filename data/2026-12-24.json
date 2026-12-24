@@ -1,0 +1,772 @@
+{
+  "date": "2026-12-24",
+  "trending_daily": [
+    {
+      "repo": "mlflow/mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "lang": "Python",
+      "stars_period": "14",
+      "stars_total": "29717",
+      "url": "https://github.com/mlflow/mlflow"
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "desc": "Data validation using Python type hints",
+      "lang": "Python",
+      "stars_period": "34",
+      "stars_total": "30279",
+      "url": "https://github.com/pydantic/pydantic"
+    },
+    {
+      "repo": "apache/kafka",
+      "desc": "Apache Kafka - A distributed event streaming platform",
+      "lang": "Java",
+      "stars_period": "17",
+      "stars_total": "34494",
+      "url": "https://github.com/apache/kafka"
+    },
+    {
+      "repo": "solidjs/solid",
+      "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "lang": "TypeScript",
+      "stars_period": "",
+      "stars_total": "37233",
+      "url": "https://github.com/solidjs/solid"
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "desc": "web development for the rest of us",
+      "lang": "JavaScript",
+      "stars_period": "24",
+      "stars_total": "90275",
+      "url": "https://github.com/sveltejs/svelte"
+    },
+    {
+      "repo": "golang/go",
+      "desc": "The Go programming language",
+      "lang": "Go",
+      "stars_period": "45",
+      "stars_total": "138442",
+      "url": "https://github.com/golang/go"
+    },
+    {
+      "repo": "dmlc/xgboost",
+      "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "lang": "C++",
+      "stars_period": "5",
+      "stars_total": "29202",
+      "url": "https://github.com/dmlc/xgboost"
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "lang": "Python",
+      "stars_period": "55",
+      "stars_total": "99461",
+      "url": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "lang": "TypeScript",
+      "stars_period": "139",
+      "stars_total": "215236",
+      "url": "https://github.com/n8n-io/n8n"
+    },
+    {
+      "repo": "electron/electron",
+      "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "lang": "C++",
+      "stars_period": "17",
+      "stars_total": "124564",
+      "url": "https://github.com/electron/electron"
+    },
+    {
+      "repo": "eslint/eslint",
+      "desc": "Find and fix problems in your JavaScript code.",
+      "lang": "JavaScript",
+      "stars_period": "4",
+      "stars_total": "27794",
+      "url": "https://github.com/eslint/eslint"
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "lang": "Rust",
+      "stars_period": "649",
+      "stars_total": "110189",
+      "url": "https://github.com/ruvnet/RuView"
+    },
+    {
+      "repo": "gohugoio/hugo",
+      "desc": "The world’s fastest framework for building websites.",
+      "lang": "Go",
+      "stars_period": "14",
+      "stars_total": "90955",
+      "url": "https://github.com/gohugoio/hugo"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "lang": "Python",
+      "stars_period": "1249",
+      "stars_total": "168825",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "repo": "mongodb/mongo",
+      "desc": "The MongoDB Database",
+      "lang": "C++",
+      "stars_period": "7",
+      "stars_total": "28816",
+      "url": "https://github.com/mongodb/mongo"
+    },
+    {
+      "repo": "keycloak/keycloak",
+      "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+      "lang": "Java",
+      "stars_period": "23",
+      "stars_total": "38656",
+      "url": "https://github.com/keycloak/keycloak"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "stars_period": "851",
+      "stars_total": "8915",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "repo": "NVIDIA/NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "lang": "Python",
+      "stars_period": "2957",
+      "stars_total": "11419",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "lang": "TypeScript",
+      "stars_period": "526",
+      "stars_total": "129069",
+      "url": "https://github.com/earendil-works/pi"
+    },
+    {
+      "repo": "appwrite/appwrite",
+      "desc": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "lang": "TypeScript",
+      "stars_period": "34",
+      "stars_total": "59280",
+      "url": "https://github.com/appwrite/appwrite"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "lang": "Go",
+      "stars_period": "414",
+      "stars_total": "60507",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "repo": "mrdoob/three.js",
+      "desc": "JavaScript 3D Library.",
+      "lang": "JavaScript",
+      "stars_period": "150",
+      "stars_total": "122393",
+      "url": "https://github.com/mrdoob/three.js"
+    },
+    {
+      "repo": "evanw/esbuild",
+      "desc": "An extremely fast bundler for the web",
+      "lang": "Go",
+      "stars_period": "4",
+      "stars_total": "40356",
+      "url": "https://github.com/evanw/esbuild"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "Ekaterina-nikitin/agentgpt",
+        "desc": "For developers automating browser tasks, AgentGPT is the agent framework that turns natural language goals into autonomous web actions.",
+        "lang": "Rust",
+        "stars_total": 108,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "agentgpt",
+          "agentgpt-comparison",
+          "agentgpt-desktop",
+          "agentgpt-features",
+          "agentgpt-pc",
+          "agentgpt-portable",
+          "agentgpt-premium"
+        ],
+        "url": "https://github.com/Ekaterina-nikitin/agentgpt"
+      },
+      {
+        "repo": "chaochavez6098/llama-factory",
+        "desc": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
+        "lang": "Rust",
+        "stars_total": 107,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-llama-factory",
+          "gpt",
+          "llama",
+          "llama-factory",
+          "llama-factory-advanced-tutorial",
+          "llama-factory-basics",
+          "llama-factory-installer"
+        ],
+        "url": "https://github.com/chaochavez6098/llama-factory"
+      },
+      {
+        "repo": "OksanaSolutions35/xinference",
+        "desc": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+        "lang": "Rust",
+        "stars_total": 107,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "embedding",
+          "faiss",
+          "fastchat",
+          "gpt",
+          "knowledge-base",
+          "langchain",
+          "llama"
+        ],
+        "url": "https://github.com/OksanaSolutions35/xinference"
+      },
+      {
+        "repo": "disoto78/deepseek-cli",
+        "desc": "Deepseek CLI is a command-line client that sends prompts to the DeepSeek API and prints the model responses directly in your terminal.",
+        "lang": "Rust",
+        "stars_total": 106,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-deepseek-cli",
+          "cli",
+          "codex",
+          "deepseek",
+          "deepseek-cli",
+          "deepseek-cli-advanced-tutorial",
+          "deepseek-cli-basics"
+        ],
+        "url": "https://github.com/disoto78/deepseek-cli"
+      },
+      {
+        "repo": "barbar4-wang1992/swe-agent",
+        "desc": "Swe Agent is a coding agent that takes a GitHub issue and opens a pull request with the fix, running tests along the way.",
+        "lang": "Rust",
+        "stars_total": 105,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-swe-agent",
+          "codex",
+          "developer-tools",
+          "fulltime",
+          "jobs",
+          "lms",
+          "modal"
+        ],
+        "url": "https://github.com/barbar4-wang1992/swe-agent"
+      },
+      {
+        "repo": "ramonw18/llama-stack",
+        "desc": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
+        "lang": "Rust",
+        "stars_total": 104,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "alternative-to-llama-stack",
+          "beginner-llama-stack",
+          "guide-setup-llama-stack",
+          "large-language-models",
+          "llama",
+          "llama-cpp",
+          "llama-stack"
+        ],
+        "url": "https://github.com/ramonw18/llama-stack"
+      },
+      {
+        "repo": "orlovbeatriz211/arize-phoenix",
+        "desc": "Arize Phoenix; open-source LLM observability and evaluation platform; trace collection, span-level debugging, dataset curation and offline evals. ML and AI engineering teams.",
+        "lang": "Rust",
+        "stars_total": 103,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "alternative-to-arize-phoenix",
+          "arize",
+          "arize-phoenix",
+          "arize-phoenix-advanced-tutorial",
+          "arize-phoenix-basics",
+          "arize-phoenix-desktop",
+          "arize-phoenix-installation-guide"
+        ],
+        "url": "https://github.com/orlovbeatriz211/arize-phoenix"
+      },
+      {
+        "repo": "liromanov2002/agent-e",
+        "desc": "Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control.",
+        "lang": "Rust",
+        "stars_total": 103,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "agent-e",
+          "agent-e-basics",
+          "agent-e-desktop",
+          "agent-e-new-version",
+          "agent-e-pc",
+          "agent-e-review",
+          "agent-e-setup-guide"
+        ],
+        "url": "https://github.com/liromanov2002/agent-e"
+      },
+      {
+        "repo": "Isabellaalekseev/reworkd",
+        "desc": "Reworkd; AI agent platform for web data extraction; automated schema generation, structured scraping and batch crawl pipelines. Data teams automating web research.",
+        "lang": "Rust",
+        "stars_total": 103,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "arm-cortex-m3",
+          "arpeggiator",
+          "community",
+          "custom-firmware",
+          "gpl-3",
+          "huodouai",
+          "korg"
+        ],
+        "url": "https://github.com/Isabellaalekseev/reworkd"
+      },
+      {
+        "repo": "adelcetin/openhands",
+        "desc": "Openhands; open-source AI coding agent for terminal and desktop workflows; sandboxed execution, repo-aware edits and multi-step task planning. Developers automating software changes.",
+        "lang": "Rust",
+        "stars_total": 102,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "agent-architecture",
+          "agentic-architecture",
+          "cli",
+          "cursor",
+          "developer-tools",
+          "llms",
+          "openhands"
+        ],
+        "url": "https://github.com/adelcetin/openhands"
+      },
+      {
+        "repo": "emre-liang/mentat-ai",
+        "desc": "Mentat AI is an AI assistant app that runs on Windows desktops. Includes multi-model chat, local file context and reusable prompt templates.",
+        "lang": "Rust",
+        "stars_total": 102,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "cache",
+          "dag",
+          "elixir",
+          "fastapi",
+          "mentat",
+          "mentat-ai",
+          "mentat-ai-desktop"
+        ],
+        "url": "https://github.com/emre-liang/mentat-ai"
+      },
+      {
+        "repo": "jok0navarro9/browser-use",
+        "desc": "Browser Use is an open-source Python library from the Browser Use team for driving web browsers with LLM agents, with element extraction and multi-step task execution on Windows.",
+        "lang": "Rust",
+        "stars_total": 102,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "android",
+          "browser-use",
+          "browser-use-desktop",
+          "browser-use-pc",
+          "browser-use-plugin",
+          "browser-use-pro",
+          "browser-use-review"
+        ],
+        "url": "https://github.com/jok0navarro9/browser-use"
+      },
+      {
+        "repo": "Akchopra65/gpt-engineer",
+        "desc": "For developers who specify software in plain English, Gpt Engineer turns natural language prompts into working code and runs the build loop for you.",
+        "lang": "Rust",
+        "stars_total": 101,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-gpt-engineer",
+          "chat-gpt-tutorial",
+          "chatbot",
+          "gpt",
+          "gpt-engineer",
+          "gpt-engineer-advanced-tutorial",
+          "gpt-engineer-alternative"
+        ],
+        "url": "https://github.com/Akchopra65/gpt-engineer"
+      },
+      {
+        "repo": "putramartins6/opencode-ai",
+        "desc": "Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation. Developers and DevOps teams.",
+        "lang": "Rust",
+        "stars_total": 101,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "antigravity",
+          "cli",
+          "cursor",
+          "deepseek",
+          "desktop-app",
+          "developer-tools",
+          "gemini"
+        ],
+        "url": "https://github.com/putramartins6/opencode-ai"
+      },
+      {
+        "repo": "micha3l8/agent-os",
+        "desc": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
+        "lang": "Rust",
+        "stars_total": 100,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "agent-os",
+          "agent-os-advanced-tutorial",
+          "agent-os-basics",
+          "agent-os-desktop",
+          "agent-os-setup-guide",
+          "agent-os-tutorial",
+          "agent-os-workflow-tips"
+        ],
+        "url": "https://github.com/micha3l8/agent-os"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "Sudhendra/pretrain-index",
+        "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "lang": "TypeScript",
+        "stars_total": 1777,
+        "created": "2026-12-19",
+        "topics": [
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "mcp-server"
+        ],
+        "url": "https://github.com/Sudhendra/pretrain-index"
+      },
+      {
+        "repo": "thom-heinrich/piratecontextprotocol",
+        "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+        "lang": "Python",
+        "stars_total": 566,
+        "created": "2026-12-20",
+        "topics": [
+          "agent-to-agent",
+          "ai-agents",
+          "capability-urls",
+          "hypermedia",
+          "llm",
+          "mcp",
+          "model-context-protocol",
+          "multi-agent"
+        ],
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+      },
+      {
+        "repo": "erfanzar/inferrax",
+        "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+        "lang": "Rust",
+        "stars_total": 441,
+        "created": "2026-12-22",
+        "topics": [
+          "anthropic-api",
+          "apple-silicon",
+          "inference",
+          "llm",
+          "metal",
+          "mlx",
+          "moe",
+          "openai-api"
+        ],
+        "url": "https://github.com/erfanzar/inferrax"
+      },
+      {
+        "repo": "biomklfasery/decepticon",
+        "desc": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
+        "lang": "Python",
+        "stars_total": 398,
+        "created": "2026-12-18",
+        "topics": [
+          "ai-agent",
+          "autonomous",
+          "cybersecurity",
+          "decepticon",
+          "langgraph",
+          "llm",
+          "pentest",
+          "red-team"
+        ],
+        "url": "https://github.com/biomklfasery/decepticon"
+      },
+      {
+        "repo": "RNA4219/NemoSand",
+        "desc": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+        "lang": "Python",
+        "stars_total": 238,
+        "created": "2026-12-20",
+        "topics": [
+          "conditional-memory",
+          "engram",
+          "gguf",
+          "llama-cpp",
+          "llm",
+          "moe"
+        ],
+        "url": "https://github.com/RNA4219/NemoSand"
+      },
+      {
+        "repo": "quanliew28/baremetal.llm",
+        "desc": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+        "lang": "Rust",
+        "stars_total": 211,
+        "created": "2026-12-22",
+        "topics": [
+          "android",
+          "arm64",
+          "bare-metal",
+          "gguf",
+          "kernel",
+          "llm",
+          "llm-inference",
+          "no-std"
+        ],
+        "url": "https://github.com/quanliew28/baremetal.llm"
+      },
+      {
+        "repo": "valvo2999/claude-jailbreak",
+        "desc": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+        "lang": "",
+        "stars_total": 129,
+        "created": "2026-12-22",
+        "topics": [
+          "adversarial-ai",
+          "ai-jailbreak",
+          "ai-jailbreaks",
+          "ai-red-teaming",
+          "ai-safety",
+          "anthropic",
+          "claude",
+          "claude-ai"
+        ],
+        "url": "https://github.com/valvo2999/claude-jailbreak"
+      },
+      {
+        "repo": "51bodila/multi-model-cheat-codes",
+        "desc": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo",
+        "lang": "Shell",
+        "stars_total": 115,
+        "created": "2026-12-18",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "antigravity",
+          "claude",
+          "claude-code",
+          "codex",
+          "gemini",
+          "llm"
+        ],
+        "url": "https://github.com/51bodila/multi-model-cheat-codes"
+      },
+      {
+        "repo": "Mukicheung/SymHost",
+        "desc": "Local-First AI Agent Cockpit (iOS 26 Liquid Glass & Dynamic Island), Cross-Agent SQLite FTS5 Memory, 3-Pane Web Workbench & 2026 Multi-Vendor Token ROI Ledger · 个人 AI 随身总控、跨模型长期记忆与算力账单套件",
+        "lang": "Swift",
+        "stars_total": 106,
+        "created": "2026-12-22",
+        "topics": [
+          "agent-memory",
+          "ai-agent",
+          "ai-tools",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "cursor",
+          "developer-tools"
+        ],
+        "url": "https://github.com/Mukicheung/SymHost"
+      },
+      {
+        "repo": "Limbo0x01/osm",
+        "desc": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+        "lang": "Go",
+        "stars_total": 97,
+        "created": "2026-12-21",
+        "topics": [
+          "ai-agent",
+          "bug-bounty",
+          "cli",
+          "ctf",
+          "golang",
+          "hacking-tool",
+          "llama-cpp",
+          "llm"
+        ],
+        "url": "https://github.com/Limbo0x01/osm"
+      },
+      {
+        "repo": "Naton1/printer",
+        "desc": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto,",
+        "lang": "Python",
+        "stars_total": 94,
+        "created": "2026-12-19",
+        "topics": [
+          "ai-agents",
+          "algorithmic-trading",
+          "alpaca",
+          "autonomous-agents",
+          "claude",
+          "kalshi",
+          "llm",
+          "llm-agents"
+        ],
+        "url": "https://github.com/Naton1/printer"
+      },
+      {
+        "repo": "aktor-lab/weight-xray",
+        "desc": "Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
+        "lang": "Python",
+        "stars_total": 91,
+        "created": "2026-12-22",
+        "topics": [
+          "ai-agents",
+          "aktor-lab",
+          "dead-neurons",
+          "exl3",
+          "gguf",
+          "llm",
+          "llm-inference",
+          "local-llm"
+        ],
+        "url": "https://github.com/aktor-lab/weight-xray"
+      },
+      {
+        "repo": "actual-computer/actual-cpp",
+        "desc": "Actual's fork of llama.cpp: the engine in the Actual client",
+        "lang": "C++",
+        "stars_total": 78,
+        "created": "2026-12-18",
+        "topics": [
+          "cuda",
+          "gguf",
+          "inference",
+          "llama-cpp",
+          "llm",
+          "metal"
+        ],
+        "url": "https://github.com/actual-computer/actual-cpp"
+      },
+      {
+        "repo": "GenesysBrainLLD/brain_core",
+        "desc": "Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.",
+        "lang": "TypeScript",
+        "stars_total": 71,
+        "created": "2026-12-21",
+        "topics": [
+          "agent-memory",
+          "ai-agents",
+          "ai-memory",
+          "data-governance",
+          "data-masking",
+          "data-privacy",
+          "enterprise-ai",
+          "knowledge-graph"
+        ],
+        "url": "https://github.com/GenesysBrainLLD/brain_core"
+      },
+      {
+        "repo": "AliceArchiveX/CausalElastic-750B",
+        "desc": "Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.",
+        "lang": "Python",
+        "stars_total": 59,
+        "created": "2026-12-19",
+        "topics": [
+          "748b",
+          "cuda",
+          "deepseek-harness",
+          "deepseek-v4",
+          "llm",
+          "llm-inference",
+          "local-llm",
+          "moe"
+        ],
+        "url": "https://github.com/AliceArchiveX/CausalElastic-750B"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Anthropic is speedrunning the \"trust\" problem",
+        "points": 350,
+        "comments": 185,
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "points": 1373,
+        "comments": 548,
+        "url": "https://news.ycombinator.com/item?id=51002896",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+        "points": 141,
+        "comments": 27,
+        "url": "https://github.com/day50-dev/unrefuse",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Ask HN: So, where is all the improvement?",
+        "points": 326,
+        "comments": 425,
+        "url": "https://news.ycombinator.com/item?id=50993690",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+        "points": 28,
+        "comments": 3,
+        "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+        "date": "2026-12-20"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
