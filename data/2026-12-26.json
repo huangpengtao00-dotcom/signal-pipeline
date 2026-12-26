@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-26",
+  "trending_daily": [
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "lang": "Dart",
+      "stars_period": "2375",
+      "stars_total": "78239",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "lang": "JavaScript",
+      "stars_period": "870",
+      "stars_total": "10313",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "lang": "Go",
+      "stars_period": "469",
+      "stars_total": "61355",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "lang": "Python",
+      "stars_period": "69",
+      "stars_total": "30387",
+      "url": "https://github.com/mlflow/mlflow"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "lang": "Python",
+      "stars_period": "1962",
+      "stars_total": "172001",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "stars_period": "1504",
+      "stars_total": "11815",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "lang": "C",
+      "stars_period": "281",
+      "stars_total": "3837",
+      "url": "https://github.com/Gamer92000/echo-dot-assist"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "lang": "TypeScript",
+      "stars_period": "83",
+      "stars_total": "9730",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+    },
+    {
+      "repo": "pydantic/monty",
+      "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "lang": "Rust",
+      "stars_period": "294",
+      "stars_total": "10295",
+      "url": "https://github.com/pydantic/monty"
+    },
+    {
+      "repo": "armanlife/arman-vpn-client",
+      "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "lang": "Go",
+      "stars_period": "340",
+      "stars_total": "2584",
+      "url": "https://github.com/armanlife/arman-vpn-client"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars_period": "354",
+      "stars_total": "26187",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "lang": "Python",
+      "stars_period": "271",
+      "stars_total": "66097",
+      "url": "https://github.com/BerriAI/litellm"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "lang": "Python",
+      "stars_period": "142",
+      "stars_total": "7531",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "lang": "TypeScript",
+      "stars_period": "1281",
+      "stars_total": "112496",
+      "url": "https://github.com/pingdotgg/t3code"
+    }
+  ],
+  "new_repos": {
+    "agent": [
+      {
+        "repo": "Gunesmonica86/milvus",
+        "desc": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+        "lang": "Rust",
+        "stars_total": 307,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "anns",
+          "chatbot",
+          "faiss",
+          "image-search",
+          "knowledge-base",
+          "langchain",
+          "milvus"
+        ],
+        "url": "https://github.com/Gunesmonica86/milvus"
+      },
+      {
+        "repo": "putramartins6/opencode-ai",
+        "desc": "Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation. Developers and DevOps teams.",
+        "lang": "Rust",
+        "stars_total": 300,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "antigravity",
+          "cli",
+          "cursor",
+          "deepseek",
+          "desktop-app",
+          "developer-tools",
+          "gemini"
+        ],
+        "url": "https://github.com/putramartins6/opencode-ai"
+      },
+      {
+        "repo": "Ekaterina-nikitin/agentgpt",
+        "desc": "For developers automating browser tasks, AgentGPT is the agent framework that turns natural language goals into autonomous web actions.",
+        "lang": "Rust",
+        "stars_total": 297,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "agentgpt",
+          "agentgpt-comparison",
+          "agentgpt-desktop",
+          "agentgpt-features",
+          "agentgpt-pc",
+          "agentgpt-portable",
+          "agentgpt-premium"
+        ],
+        "url": "https://github.com/Ekaterina-nikitin/agentgpt"
+      },
+      {
+        "repo": "barbar4-wang1992/swe-agent",
+        "desc": "Swe Agent is a coding agent that takes a GitHub issue and opens a pull request with the fix, running tests along the way.",
+        "lang": "Rust",
+        "stars_total": 296,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-swe-agent",
+          "codex",
+          "developer-tools",
+          "fulltime",
+          "jobs",
+          "lms",
+          "modal"
+        ],
+        "url": "https://github.com/barbar4-wang1992/swe-agent"
+      },
+      {
+        "repo": "jok0navarro9/browser-use",
+        "desc": "Browser Use is an open-source Python library from the Browser Use team for driving web browsers with LLM agents, with element extraction and multi-step task execution on Windows.",
+        "lang": "Rust",
+        "stars_total": 296,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "android",
+          "browser-use",
+          "browser-use-desktop",
+          "browser-use-pc",
+          "browser-use-plugin",
+          "browser-use-pro",
+          "browser-use-review"
+        ],
+        "url": "https://github.com/jok0navarro9/browser-use"
+      },
+      {
+        "repo": "Akchopra65/gpt-engineer",
+        "desc": "For developers who specify software in plain English, Gpt Engineer turns natural language prompts into working code and runs the build loop for you.",
+        "lang": "Rust",
+        "stars_total": 295,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-gpt-engineer",
+          "chat-gpt-tutorial",
+          "chatbot",
+          "gpt",
+          "gpt-engineer",
+          "gpt-engineer-advanced-tutorial",
+          "gpt-engineer-alternative"
+        ],
+        "url": "https://github.com/Akchopra65/gpt-engineer"
+      },
+      {
+        "repo": "GreenCoreFast/gpt-researcher",
+        "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+        "lang": "Rust",
+        "stars_total": 294,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-gpt-researcher",
+          "chat-gpt-tutorial",
+          "gpt",
+          "gpt-3",
+          "gpt-4o",
+          "gpt-researcher",
+          "gpt-researcher-basics"
+        ],
+        "url": "https://github.com/GreenCoreFast/gpt-researcher"
+      },
+      {
+        "repo": "OksanaSolutions35/xinference",
+        "desc": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+        "lang": "Rust",
+        "stars_total": 294,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "embedding",
+          "faiss",
+          "fastchat",
+          "gpt",
+          "knowledge-base",
+          "langchain",
+          "llama"
+        ],
+        "url": "https://github.com/OksanaSolutions35/xinference"
+      },
+      {
+        "repo": "disoto78/deepseek-cli",
+        "desc": "Deepseek CLI is a command-line client that sends prompts to the DeepSeek API and prints the model responses directly in your terminal.",
+        "lang": "Rust",
+        "stars_total": 293,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-deepseek-cli",
+          "cli",
+          "codex",
+          "deepseek",
+          "deepseek-cli",
+          "deepseek-cli-advanced-tutorial",
+          "deepseek-cli-basics"
+        ],
+        "url": "https://github.com/disoto78/deepseek-cli"
+      },
+      {
+        "repo": "chaochavez6098/llama-factory",
+        "desc": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
+        "lang": "Rust",
+        "stars_total": 292,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-llama-factory",
+          "gpt",
+          "llama",
+          "llama-factory",
+          "llama-factory-advanced-tutorial",
+          "llama-factory-basics",
+          "llama-factory-installer"
+        ],
+        "url": "https://github.com/chaochavez6098/llama-factory"
+      },
+      {
+        "repo": "Logic4ppRed/smithery-ai",
+        "desc": "Connects LLM clients to MCP servers with hosted deployment and config search in Smithery AI.",
+        "lang": "Rust",
+        "stars_total": 292,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "api",
+          "audio",
+          "claude-desktop",
+          "claude-integration",
+          "developer-tools",
+          "fastmcp",
+          "llms"
+        ],
+        "url": "https://github.com/Logic4ppRed/smithery-ai"
+      },
+      {
+        "repo": "LukmanDelgado/promptfoo",
+        "desc": "Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.",
+        "lang": "Rust",
+        "stars_total": 292,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "benchmark",
+          "ci-cd",
+          "evals",
+          "evaluation-framework",
+          "llmops",
+          "promptfoo",
+          "promptfoo-alternative"
+        ],
+        "url": "https://github.com/LukmanDelgado/promptfoo"
+      },
+      {
+        "repo": "Jian-app-90/anthropic-sdk",
+        "desc": "For developers integrating Claude into their apps, the Anthropic SDK provides typed clients for Python and TypeScript that wrap the Messages API and handle streaming responses.",
+        "lang": "Rust",
+        "stars_total": 291,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "anthropic-sdk",
+          "anthropic-sdk-desktop",
+          "anthropic-sdk-guide",
+          "anthropic-sdk-install",
+          "anthropic-sdk-pc",
+          "anthropic-sdk-plugin",
+          "anthropic-sdk-pro"
+        ],
+        "url": "https://github.com/Jian-app-90/anthropic-sdk"
+      },
+      {
+        "repo": "liromanov2002/agent-e",
+        "desc": "Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control.",
+        "lang": "Rust",
+        "stars_total": 291,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "agent-e",
+          "agent-e-basics",
+          "agent-e-desktop",
+          "agent-e-new-version",
+          "agent-e-pc",
+          "agent-e-review",
+          "agent-e-setup-guide"
+        ],
+        "url": "https://github.com/liromanov2002/agent-e"
+      },
+      {
+        "repo": "Chauhanfatih/cursor-project-rules",
+        "desc": "Cursor Project Rules; reusable AI coding rule sets for Cursor; project scoping, rule versioning, team sharing across workspaces.",
+        "lang": "Rust",
+        "stars_total": 291,
+        "created": "2026-12-22",
+        "topics": [
+          "agent",
+          "beginner-cursor-project-rules",
+          "copilot",
+          "cursor",
+          "cursor-chinese-tutorial",
+          "cursor-pro",
+          "cursor-project-rules",
+          "cursor-project-rules-basics"
+        ],
+        "url": "https://github.com/Chauhanfatih/cursor-project-rules"
+      }
+    ],
+    "llm": [
+      {
+        "repo": "thom-heinrich/piratecontextprotocol",
+        "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+        "lang": "Python",
+        "stars_total": 961,
+        "created": "2026-12-20",
+        "topics": [
+          "agent-to-agent",
+          "ai-agents",
+          "capability-urls",
+          "hypermedia",
+          "llm",
+          "mcp",
+          "model-context-protocol",
+          "multi-agent"
+        ],
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+      },
+      {
+        "repo": "erfanzar/inferrax",
+        "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+        "lang": "Rust",
+        "stars_total": 804,
+        "created": "2026-12-22",
+        "topics": [
+          "anthropic-api",
+          "apple-silicon",
+          "inference",
+          "llm",
+          "metal",
+          "mlx",
+          "moe",
+          "openai-api"
+        ],
+        "url": "https://github.com/erfanzar/inferrax"
+      },
+      {
+        "repo": "zeeekh35k/deepseek-pojia",
+        "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+        "lang": "Python",
+        "stars_total": 669,
+        "created": "2026-12-23",
+        "topics": [
+          "ai",
+          "deepseek",
+          "dsh",
+          "jailbreak",
+          "llm",
+          "plugin",
+          "prompt"
+        ],
+        "url": "https://github.com/zeeekh35k/deepseek-pojia"
+      },
+      {
+        "repo": "bharinosha/deepseek-harness-pojia",
+        "desc": "DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+        "lang": "Python",
+        "stars_total": 350,
+        "created": "2026-12-23",
+        "topics": [
+          "ai",
+          "deepseek-harness",
+          "dsh",
+          "jailbreak",
+          "llm",
+          "plugin",
+          "prompt"
+        ],
+        "url": "https://github.com/bharinosha/deepseek-harness-pojia"
+      },
+      {
+        "repo": "cscsearching/ai-api-price-calculator",
+        "desc": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。",
+        "lang": "JavaScript",
+        "stars_total": 340,
+        "created": "2026-12-22",
+        "topics": [
+          "ai-api",
+          "api-price-comparison",
+          "api-pricing",
+          "api-proxy",
+          "api-ranking",
+          "api-relay",
+          "claude",
+          "claude-api"
+        ],
+        "url": "https://github.com/cscsearching/ai-api-price-calculator"
+      },
+      {
+        "repo": "hawerjamon/gpt-pojia",
+        "desc": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+        "lang": "Python",
+        "stars_total": 283,
+        "created": "2026-12-23",
+        "topics": [
+          "ai",
+          "gpt",
+          "jailbreak",
+          "llm",
+          "prompt",
+          "prompt-engineering"
+        ],
+        "url": "https://github.com/hawerjamon/gpt-pojia"
+      },
+      {
+        "repo": "RNA4219/NemoSand",
+        "desc": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+        "lang": "Python",
+        "stars_total": 281,
+        "created": "2026-12-20",
+        "topics": [
+          "conditional-memory",
+          "engram",
+          "gguf",
+          "llama-cpp",
+          "llm",
+          "moe"
+        ],
+        "url": "https://github.com/RNA4219/NemoSand"
+      },
+      {
+        "repo": "quanliew28/baremetal.llm",
+        "desc": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+        "lang": "Rust",
+        "stars_total": 248,
+        "created": "2026-12-22",
+        "topics": [
+          "android",
+          "arm64",
+          "bare-metal",
+          "gguf",
+          "kernel",
+          "llm",
+          "llm-inference",
+          "no-std"
+        ],
+        "url": "https://github.com/quanliew28/baremetal.llm"
+      },
+      {
+        "repo": "khang99kl/antigravity-pojia",
+        "desc": "Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。",
+        "lang": "Python",
+        "stars_total": 222,
+        "created": "2026-12-23",
+        "topics": [
+          "ai",
+          "antigravity",
+          "dsh",
+          "jailbreak",
+          "llm",
+          "plugin",
+          "prompt",
+          "prompt-engineering"
+        ],
+        "url": "https://github.com/khang99kl/antigravity-pojia"
+      },
+      {
+        "repo": "yyexee/fanzhongli-pojia",
+        "desc": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。",
+        "lang": "Python",
+        "stars_total": 222,
+        "created": "2026-12-23",
+        "topics": [
+          "ai",
+          "antigravity",
+          "jailbreak",
+          "llm",
+          "plugin",
+          "prompt",
+          "prompt-injection"
+        ],
+        "url": "https://github.com/yyexee/fanzhongli-pojia"
+      },
+      {
+        "repo": "binkljinokef/claude-pojia",
+        "desc": "Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。",
+        "lang": "Python",
+        "stars_total": 218,
+        "created": "2026-12-23",
+        "topics": [
+          "ai",
+          "claude",
+          "jailbreak",
+          "llm",
+          "plugin",
+          "prompt"
+        ],
+        "url": "https://github.com/binkljinokef/claude-pojia"
+      },
+      {
+        "repo": "Mukicheung/SymHost",
+        "desc": "Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane Concurrent Agent Workbench & Local SQLite FTS5 Memory · 个人 AI 系统：AI 小镇多机与随身总控、三栏并发工作台与跨模型长期记忆库",
+        "lang": "Swift",
+        "stars_total": 207,
+        "created": "2026-12-22",
+        "topics": [
+          "agent-memory",
+          "ai-agent",
+          "ai-tools",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "cursor",
+          "developer-tools"
+        ],
+        "url": "https://github.com/Mukicheung/SymHost"
+      },
+      {
+        "repo": "valvo2999/claude-jailbreak",
+        "desc": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+        "lang": "",
+        "stars_total": 137,
+        "created": "2026-12-22",
+        "topics": [
+          "adversarial-ai",
+          "ai-jailbreak",
+          "ai-jailbreaks",
+          "ai-red-teaming",
+          "ai-safety",
+          "anthropic",
+          "claude",
+          "claude-ai"
+        ],
+        "url": "https://github.com/valvo2999/claude-jailbreak"
+      },
+      {
+        "repo": "moysesinsan23/clickup-full-bajaren",
+        "desc": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
+        "lang": "HTML",
+        "stars_total": 132,
+        "created": "2026-12-25",
+        "topics": [
+          "ai",
+          "artificial-intelligence",
+          "claude-code",
+          "claude-duet",
+          "clickup",
+          "clickup-api",
+          "cursor-ai",
+          "grokbot"
+        ],
+        "url": "https://github.com/moysesinsan23/clickup-full-bajaren"
+      },
+      {
+        "repo": "vixhal-baraiya/microgpt-blood",
+        "desc": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+        "lang": "",
+        "stars_total": 112,
+        "created": "2026-12-24",
+        "topics": [
+          "artificial-intelligence",
+          "blood-lang",
+          "deep-learning",
+          "gpt",
+          "llm",
+          "machine-learning",
+          "microgpt"
+        ],
+        "url": "https://github.com/vixhal-baraiya/microgpt-blood"
+      }
+    ]
+  },
+  "sample_mentions": {
+    "Claude Code": [
+      {
+        "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+        "points": 42,
+        "comments": 13,
+        "url": "https://github.com/cl3m/swift-native",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Anthropic is speedrunning the \"trust\" problem",
+        "points": 355,
+        "comments": 186,
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "points": 1409,
+        "comments": 560,
+        "url": "https://news.ycombinator.com/item?id=51002896",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+        "points": 143,
+        "comments": 27,
+        "url": "https://github.com/day50-dev/unrefuse",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Ask HN: So, where is all the improvement?",
+        "points": 327,
+        "comments": 426,
+        "url": "https://news.ycombinator.com/item?id=50993690",
+        "date": "2026-12-21"
+      }
+    ],
+    "Copilot Studio": [],
+    "MCP protocol": []
+  }
+}
